@@ -13,6 +13,7 @@ const I18N = {
     heroSubName: 'Faisorn Hehduereh',
     footerName: 'ฟัยศรน์ เฮะดือเระ (Faisorn Hehduereh)',
     qlSalah: 'Salah App — แอปเวลาละหมาด (Live)',
+    qlNativa: 'Nativa — แอปฝึกภาษาอังกฤษ (Live)',
     heroRole: 'นักพัฒนาเว็บและแอปพลิเคชัน (6+ ปี) · งานประสานงานไอที วางระบบเครือข่าย และผลิตสื่อดิจิทัล',
     heroDesc:
       'บัณฑิตวิทยาศาสตรบัณฑิต สาขาเทคโนโลยีสารสนเทศและการสื่อสาร (ICT) ม.อ. ปัตตานี (เกรดเฉลี่ย 3.23) มีประสบการณ์พัฒนาเว็บและแอปพลิเคชันให้องค์กรชั้นนำอย่าง <strong>SCB, AIS และ CP ALL (7-Eleven)</strong> ควบคู่กับความสามารถด้าน <strong>ตัดต่อวิดีโอ (Premiere Pro, After Effects), ออกแบบสื่อ (Canva), ซ่อมบำรุงคอมพิวเตอร์ วางระบบเครือข่าย และประสานงานจัดกิจกรรม</strong> ในฐานะอดีตประธานชมรมไอที ม.อ. ปัตตานี',
@@ -91,6 +92,7 @@ const I18N = {
     heroSubName: 'นายฟัยศรน์ เฮะดือเระ',
     footerName: 'Faisorn Hehduereh',
     qlSalah: 'Salah App — Prayer Times & Quran (Live)',
+    qlNativa: 'Nativa — Native English App (Live)',
     heroRole: 'Web & Mobile Developer (6+ Yrs) · IT Operations, Networking & Digital Media Coordinator',
     heroDesc:
       'B.Sc. in Information and Communication Technology (ICT), Prince of Songkla University Pattani (GPAX 3.23). 6+ years building enterprise web and mobile applications for <strong>SCB, AIS, and CP ALL (7-Eleven)</strong>, combined with hands-on skills in <strong>video editing (Premiere Pro, After Effects), graphic design (Canva), PC maintenance, event networking, and team coordination</strong> as former President of IT Club PSU Pattani.',
@@ -214,6 +216,35 @@ const LIVE_APPS = [
       { src: 'assets/images/salah-app-1.png', caption: { th: 'หน้าเวลาละหมาดพร้อมนับถอยหลังและพิกัด GPS', en: 'Prayer times dashboard with countdown & GPS location' } },
       { src: 'assets/images/salah-app-2.png', caption: { th: 'เข็มทิศทิศกิบลัตพร้อมแสดงระยะทางถึงกะอ์บะฮ์', en: 'Interactive Qibla compass showing bearing & distance' } },
       { src: 'assets/images/salah-app-3.png', caption: { th: 'หน้าอัลกุรอานครบ 114 ซูเราะฮ์ พร้อมค้นหาและคำแปลไทย', en: 'Searchable Quran Surah directory with Thai names & translations' } }
+    ]
+  },
+  {
+    id: 'nativa-english',
+    badge: { th: 'Live PWA · GitHub Pages', en: 'Live PWA · GitHub Pages' },
+    title: { th: 'Nativa — แอปฝึกภาษาอังกฤษสู่ Native', en: 'Nativa — Step-by-Step Native English PWA' },
+    desc: {
+      th: 'เว็บแอปพลิเคชันฝึกภาษาอังกฤษด้วยตัวเองตั้งแต่ระดับ CEFR A1 → C2 พร้อมเสียงเจ้าของภาษา US/UK ระบบทบทวนคำศัพท์ SRS และห้องฝึกเชื่อมเสียง (Connected Speech)',
+      en: 'Self-paced English learning PWA from CEFR A1 to C2 featuring US/UK native audio, 12 structured lessons, Spaced Repetition vocabulary vault, and an interactive Speaking Lab.'
+    },
+    highlights: {
+      th: [
+        'เส้นทางการเรียน 12 ด่าน (A1–C2) พร้อมแบบทดสอบวัดระดับและสลับสำเนียง US / UK',
+        'คลังคำศัพท์และระบบทบทวน SRS พร้อมคำอ่าน IPA เทียบคำพื้นฐานสู่สำนวน Native และฝึกออกเสียงผ่านไมค์',
+        'ห้องฝึกพูด Lab (Connected Speech) ฝึกเชื่อมเสียงและการลดรูปคำ รองรับ PWA ใช้งานออฟไลน์ได้'
+      ],
+      en: [
+        '12 structured lessons (CEFR A1–C2) with placement test and US/UK accent switching',
+        'Master Vocabulary & SRS Vault with IPA phonetics, basic-to-native upgrades & live mic practice',
+        'Native Speaking Lab for Connected Speech drills with offline-capable PWA support'
+      ]
+    },
+    tags: ['TypeScript', 'PWA Offline', 'Speech & Audio', 'GitHub Pages'],
+    liveUrl: 'https://faisol6.github.io/english-learn-by-myself/',
+    repoUrl: 'https://github.com/faisol6/english-learn-by-myself',
+    images: [
+      { src: 'assets/images/nativa-1.png', caption: { th: 'หน้าเส้นทางการเรียน (A1 → C2) พร้อมระบบติดตามเป้าหมายรายวัน', en: 'Main learning path (A1 → C2) with daily speaking goal tracker' } },
+      { src: 'assets/images/nativa-2.png', caption: { th: 'คลังคำศัพท์ A1–C2 พร้อมระบบทบทวน SRS และเทียบคำแบบ Native', en: 'Master Vocabulary & SRS Vault with IPA and basic-to-native comparisons' } },
+      { src: 'assets/images/nativa-3.png', caption: { th: 'ห้องฝึกพูด Lab ฝึกเชื่อมเสียง (Connected Speech) และออกเสียงผ่านไมค์', en: 'Native Speaking Lab with Connected Speech drills and mic practice' } }
     ]
   }
 ];
