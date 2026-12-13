@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ฟัยศรน์ เฮะดือเระ | Portfolio — Web, Mobile, IT & Media</title>
+  <meta name="description" content="แฟ้มสะสมผลงาน นายฟัยศรน์ เฮะดือเระ (Faisorn Hehduereh) — นักพัฒนาเว็บและแอปพลิเคชัน ประสบการณ์กว่า 6 ปี (SCB, AIS, CP ALL) พร้อมทักษะงานไอที เครือข่าย ผลิตสื่อ และประสานงานกิจกรรม" />
+  <meta property="og:title" content="ฟัยศรน์ เฮะดือเระ | Portfolio" />
+  <meta property="og:description" content="Web & Mobile Developer (6+ ปี) · IT Operations, Media Production & Event Coordinator" />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark">FH</span>
+        <span class="brand-text">
+          <strong data-i18n="brandName">ฟัยศรน์ เฮะดือเระ</strong>
+          <small>Portfolio</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#live-apps" data-i18n="navLive">ผลงานออนไลน์</a>
+        <a href="#projects" data-i18n="navProjects">ผลงานระบบ &amp; แอป</a>
+        <a href="#activities" data-i18n="navActivities">กิจกรรม &amp; งานสื่อ</a>
+        <a href="#experience" data-i18n="navExperience">ประสบการณ์</a>
+        <a href="#skills" data-i18n="navSkills">ทักษะ</a>
+        <a href="#contact" data-i18n="navContact">ติดต่อ</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="lang-toggle" id="langToggle" aria-label="Switch language">
+          <span class="lang-pill active" data-lang="th">TH</span>
+          <span class="lang-pill" data-lang="en">EN</span>
+        </button>
+        <a href="assets/docs/Faisorn_Hehduereh_Resume.pdf" target="_blank" rel="noopener" class="btn btn-sm btn-primary" data-i18n="btnResumeNav">
+          เรซูเม่ PDF
+        </a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-badge">
+            <span class="status-dot"></span>
+            <span data-i18n="heroBadge">พร้อมเริ่มงาน · ยะลา / ปัตตานี · 100% Onsite หรือ Remote</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span data-i18n="heroGreeting">นายฟัยศรน์ เฮะดือเระ</span>
+            <span class="hero-subtitle-en">Faisorn Hehduereh</span>
+          </h1>
+
+          <p class="hero-role" data-i18n="heroRole">
+            นักพัฒนาเว็บและแอปพลิเคชัน (6+ ปี) · งานประสานงานไอที วางระบบเครือข่าย และผลิตสื่อดิจิทัล
+          </p>
+
+          <p class="hero-desc" data-i18n="heroDesc">
+            บัณฑิตวิทยาศาสตรบัณฑิต สาขาเทคโนโลยีสารสนเทศและการสื่อสาร (ICT) ม.อ. ปัตตานี (เกรดเฉลี่ย 3.23) มีประสบการณ์พัฒนาเว็บและแอปพลิเคชันให้องค์กรชั้นนำอย่าง <strong>SCB, AIS และ CP ALL (7-Eleven)</strong> ควบคู่กับความสามารถด้าน <strong>ตัดต่อวิดีโอ (Premiere Pro, After Effects), ออกแบบสื่อ (Canva), ซ่อมบำรุงคอมพิวเตอร์ วางระบบเครือข่าย และประสานงานจัดกิจกรรม</strong> ในฐานะอดีตประธานชมรมไอที ม.อ. ปัตตานี
+          </p>
+
+          <div class="hero-cta">
+            <a href="#live-apps" class="btn btn-primary" data-i18n="btnExplore">ดูผลงานทั้งหมด</a>
+            <a href="assets/docs/Faisorn_Hehduereh_Resume.pdf" target="_blank" rel="noopener" class="btn btn-outline" data-i18n="btnDownloadCV">ดาวน์โหลดเรซูเม่ (PDF)</a>
+            <a href="https://github.com/faisol6" target="_blank" rel="noopener" class="btn btn-ghost">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.92.58.11.79-.25.79-.56 0-.27-.01-1.18-.02-2.14-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.23 2.75.11 3.04.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.39-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+              <span>GitHub</span>
+            </a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <strong>6+ <span data-i18n="statYearsUnit">ปี</span></strong>
+              <span data-i18n="statYearsLabel">ประสบการณ์พัฒนาซอฟต์แวร์</span>
+            </div>
+            <div class="stat-item">
+              <strong>10+</strong>
+              <span data-i18n="statProjectsLabel">ระบบและแอปใช้งานจริง</span>
+            </div>
+            <div class="stat-item">
+              <strong>3.23</strong>
+              <span data-i18n="statGpaLabel">GPAX วท.บ. ICT ม.อ. ปัตตานี</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="profile-card">
+            <div class="profile-photo-wrap">
+              <img src="assets/images/profile.jpg" alt="นายฟัยศรน์ เฮะดือเระ (Faisorn Hehduereh)" class="profile-photo" />
+            </div>
+            <div class="profile-meta">
+              <div class="meta-row">
+                <span class="meta-icon">📍</span>
+                <span data-i18n="metaLocation">ยะลา / ปัตตานี, ประเทศไทย</span>
+              </div>
+              <div class="meta-row">
+                <span class="meta-icon">📞</span>
+                <a href="tel:0624370537">062-437-0537</a>
+              </div>
+              <div class="meta-row">
+                <span class="meta-icon">✉️</span>
+                <a href="mailto:faisorn6@gmail.com">faisorn6@gmail.com</a>
+              </div>
+              <div class="meta-row">
+                <span class="meta-icon">🎓</span>
+                <span data-i18n="metaEdu">ม.สงขลานครินทร์ ปัตตานี (ICT)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Live Web Apps -->
+    <section class="section section-alt" id="live-apps">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="liveKicker">LIVE PRODUCTION APPS</span>
+          <h2 class="section-title" data-i18n="liveTitle">ผลงานเว็บแอปที่เปิดใช้งานออนไลน์ได้จริง</h2>
+          <p class="section-subtitle" data-i18n="liveSubtitle">
+            โปรเจกต์ที่ออกแบบ พัฒนา และ Deploy ขึ้นระบบจริงบน Vercel และ GitHub Pages สามารถคลิกเปิดทดลองใช้งานหรือคลิกดูภาพหน้าจอขนาดใหญ่ได้ทันที
+          </p>
+        </div>
+
+        <div class="featured-grid" id="liveAppsGrid">
+          <!-- Rendered by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Enterprise Web & Mobile Projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="projKicker">ENTERPRISE &amp; CLIENT PORTFOLIO</span>
+          <h2 class="section-title" data-i18n="projTitle">ผลงานระบบองค์กร เว็บไซต์ และแอปพลิเคชันมือถือ</h2>
+          <p class="section-subtitle" data-i18n="projSubtitle">
+            ตัวอย่างระบบจริงที่ร่วมพัฒนาทั้ง Back-Office, เว็บไซต์องค์กร, ระบบจัดการคลังสินค้า และแอปพลิเคชัน Flutter / React Native (คลิกที่การ์ดเพื่อดูภาพหน้าจอทั้งหมดของแต่ละโปรเจกต์)
+          </p>
+        </div>
+
+        <div class="filter-bar" id="projectFilters">
+          <button class="filter-btn active" data-filter="all" data-i18n="filterAll">ทั้งหมด</button>
+          <button class="filter-btn" data-filter="backoffice" data-i18n="filterBackoffice">ระบบหลังบ้าน / Admin</button>
+          <button class="filter-btn" data-filter="web" data-i18n="filterWeb">เว็บไซต์องค์กร</button>
+          <button class="filter-btn" data-filter="mobile" data-i18n="filterMobile">แอปมือถือ (Flutter)</button>
+        </div>
+
+        <div class="projects-grid" id="enterpriseGrid">
+          <!-- Rendered by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Leadership, IT Support, Network & Media Activities -->
+    <section class="section section-alt" id="activities">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="actKicker">LEADERSHIP · IT SUPPORT · MEDIA · EVENTS</span>
+          <h2 class="section-title" data-i18n="actTitle">กิจกรรม การประสานงาน งานไอที และงานผลิตสื่อ</h2>
+          <p class="section-subtitle" data-i18n="actSubtitle">
+            ประสบการณ์นอกเหนือจากการเขียนโค้ดในฐานะอดีตประธานชมรมไอที ม.อ. ปัตตานี — ทั้งการบริหารทีม ประสานงานคณะ/หน่วยงาน วางระบบเครือข่าย ซ่อมบำรุงคอมพิวเตอร์ และผลิตสื่อประชาสัมพันธ์
+          </p>
+        </div>
+
+        <div class="activity-highlights">
+          <div class="highlight-card">
+            <div class="highlight-icon">🎬</div>
+            <h3 data-i18n="hlMediaTitle">ผลิตสื่อ &amp; ตัดต่อวิดีโอ</h3>
+            <p data-i18n="hlMediaDesc">ใช้งาน Adobe Premiere Pro, Adobe After Effects และ Canva สำหรับตัดต่อวิดีโอ ทำ Motion Graphic โปสเตอร์ แบนเนอร์ และสื่อประชาสัมพันธ์กิจกรรม</p>
+          </div>
+          <div class="highlight-card">
+            <div class="highlight-icon">🖥️</div>
+            <h3 data-i18n="hlItTitle">IT Clinic &amp; ดูแลระบบ</h3>
+            <p data-i18n="hlItDesc">ซ่อมบำรุงคอมพิวเตอร์ ลง Windows ติดตั้งโปรแกรมพื้นฐานและเฉพาะทาง แก้ไขปัญหาฮาร์ดแวร์/ซอฟต์แวร์ให้แก่นักศึกษาและบุคลากร</p>
+          </div>
+          <div class="highlight-card">
+            <div class="highlight-icon">🌐</div>
+            <h3 data-i18n="hlNetTitle">ประสานงาน &amp; วางระบบ Network งานใหญ่</h3>
+            <p data-i18n="hlNetDesc">กำกับทีมและประสานงานจัดการแข่งขัน ROV E-Sport จ.ปัตตานี (ร่วมกับ TrueMove H) รวมถึงจัดวางผังสถานที่และระบบเครือข่ายเพื่อความเสถียรให้งานของคณะต่างๆ</p>
+          </div>
+        </div>
+
+        <div class="gallery-grid" id="activityGallery">
+          <!-- Rendered by app.js -->
+        </div>
+
+        <div class="activity-footer">
+          <a href="https://www.facebook.com/it.psupattani/photos" target="_blank" rel="noopener" class="btn btn-outline btn-sm" data-i18n="btnClubFb">
+            ดูภาพกิจกรรมเพิ่มเติมที่เพจ ชมรมไอที ม.อ. ปัตตานี ↗
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Work Experience & Education -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="expKicker">CAREER &amp; EDUCATION</span>
+          <h2 class="section-title" data-i18n="expTitle">ประวัติการทำงานและการศึกษา</h2>
+        </div>
+
+        <div class="exp-layout">
+          <div class="timeline" id="experienceList">
+            <!-- Rendered by app.js -->
+          </div>
+
+          <aside class="edu-sidebar">
+            <div class="edu-card">
+              <span class="edu-badge" data-i18n="eduBadge">การศึกษา</span>
+              <h3 data-i18n="eduDegree">วิทยาศาสตรบัณฑิต (วท.บ.)</h3>
+              <p class="edu-major" data-i18n="eduMajor">สาขาเทคโนโลยีสารสนเทศและการสื่อสาร (ICT)</p>
+              <p class="edu-uni" data-i18n="eduUni">คณะวิทยาการสื่อสาร มหาวิทยาลัยสงขลานครินทร์ วิทยาเขตปัตตานี</p>
+              <div class="edu-meta">
+                <span>🎓 2016 – 2020 (พ.ศ. 2559 – 2563)</span>
+                <strong>GPAX 3.23</strong>
+              </div>
+              <div class="edu-role-note">
+                <strong data-i18n="eduClubRole">กิจกรรมระหว่างศึกษา</strong>
+                <p data-i18n="eduClubDesc">ประธานชมรมไอที ม.อ. ปัตตานี (IT Club PSU Pattani) — จัดโครงการ IT Clinic, งานแข่งขัน E-Sport และดูแลระบบเครือข่ายงานกิจกรรมของคณะ</p>
+              </div>
+            </div>
+
+            <div class="edu-card quick-links-card">
+              <h3 data-i18n="qlTitle">ลิงก์สำคัญ &amp; เอกสาร</h3>
+              <ul class="quick-links-list">
+                <li>
+                  <a href="assets/docs/Faisorn_Hehduereh_Resume.pdf" target="_blank" rel="noopener">
+                    <span>📄</span> <span data-i18n="qlResume">เรซูเม่ฉบับเต็ม (PDF)</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://halal-stock-pwa.vercel.app/" target="_blank" rel="noopener">
+                    <span>📈</span> <span>Halal Stock Terminal (Live)</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://faisol6.github.io/salah-app/" target="_blank" rel="noopener">
+                    <span>🕌</span> <span>Salah App — แอปเวลาละหมาด (Live)</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://faisol6.github.io/english-learn-by-myself/" target="_blank" rel="noopener">
+                    <span>📚</span> <span>English Learn App (Live)</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://github.com/faisol6" target="_blank" rel="noopener">
+                    <span>💻</span> <span>GitHub: github.com/faisol6</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Matrix -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="skillKicker">SKILLS &amp; TOOLKIT</span>
+          <h2 class="section-title" data-i18n="skillTitle">ทักษะความสามารถและเครื่องมือที่ใช้</h2>
+        </div>
+
+        <div class="skills-grid" id="skillsGrid">
+          <!-- Rendered by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-box">
+          <div class="contact-info">
+            <span class="section-kicker light" data-i18n="contactKicker">GET IN TOUCH</span>
+            <h2 data-i18n="contactTitle">พร้อมร่วมงานและสนับสนุนองค์กรของคุณ</h2>
+            <p data-i18n="contactDesc">
+              หากต้องการสอบถามข้อมูลเพิ่มเติม นัดสัมภาษณ์ หรือขอดูรายละเอียดผลงานเพิ่มเติม สามารถติดต่อได้โดยตรงทางโทรศัพท์หรืออีเมลด้านล่างครับ
+            </p>
+          </div>
+
+          <div class="contact-actions">
+            <div class="contact-item">
+              <span class="contact-label" data-i18n="contactPhoneLabel">โทรศัพท์</span>
+              <div class="contact-value-row">
+                <a href="tel:0624370537" class="contact-value">062-437-0537</a>
+                <button class="copy-btn" data-copy="062-437-0537" data-i18n="btnCopy">คัดลอก</button>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-label" data-i18n="contactEmailLabel">อีเมล</span>
+              <div class="contact-value-row">
+                <a href="mailto:faisorn6@gmail.com" class="contact-value">faisorn6@gmail.com</a>
+                <button class="copy-btn" data-copy="faisorn6@gmail.com" data-i18n="btnCopy">คัดลอก</button>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-label">GitHub</span>
+              <div class="contact-value-row">
+                <a href="https://github.com/faisol6" target="_blank" rel="noopener" class="contact-value">github.com/faisol6</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© 2026 <strong data-i18n="brandName">ฟัยศรน์ เฮะดือเระ</strong> (Faisorn Hehduereh) · Hosted on GitHub Pages</p>
+      <a href="#top" class="back-top" data-i18n="backToTop">กลับขึ้นด้านบน ↑</a>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div class="modal-backdrop" id="lightboxModal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="modal-badge" id="modalBadge"></span>
+          <h3 class="modal-title" id="modalTitle"></h3>
+        </div>
+        <button class="modal-close" id="modalClose" aria-label="Close">&times;</button>
+      </div>
+
+      <div class="modal-viewer">
+        <button class="viewer-nav prev" id="viewerPrev" aria-label="Previous image">&#10094;</button>
+        <div class="viewer-stage">
+          <img id="modalMainImg" src="" alt="" />
+        </div>
+        <button class="viewer-nav next" id="viewerNext" aria-label="Next image">&#10095;</button>
+      </div>
+
+      <div class="modal-caption-row">
+        <p id="modalCaption" class="modal-caption"></p>
+        <span id="modalCounter" class="modal-counter"></span>
+      </div>
+
+      <div class="modal-thumbs" id="modalThumbs"></div>
+
+      <div class="modal-body">
+        <p id="modalDesc" class="modal-desc"></p>
+        <div class="modal-tags" id="modalTags"></div>
+        <div class="modal-links" id="modalLinks"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
