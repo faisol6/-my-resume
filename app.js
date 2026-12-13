@@ -8,6 +8,12 @@ const I18N = {
     navSkills: 'ทักษะ',
     navContact: 'ติดต่อ',
     btnResumeNav: 'เรซูเม่ PDF',
+    cvCoordTitle: 'ฉบับผู้ประสานงาน & งานทั่วไป (TH)',
+    cvCoordSub: 'ธุรการ · ประสานงานหลักสูตร · ไอที & สื่อ',
+    cvDevThTitle: 'ฉบับโปรแกรมเมอร์ / นักพัฒนา (TH)',
+    cvDevThSub: 'Full-Stack · Frontend · Mobile (ภาษาไทย)',
+    cvDevEnTitle: 'Software Engineer CV (EN)',
+    cvDevEnSub: 'Senior Frontend & Full-Stack (English)',
     heroBadge: 'พร้อมเริ่มงาน · ยะลา / ปัตตานี · 100% Onsite หรือ Remote',
     heroGreeting: 'นายฟัยศรน์ เฮะดือเระ',
     heroSubName: 'Faisorn Hehduereh',
@@ -37,6 +43,9 @@ const I18N = {
     filterBackoffice: 'ระบบหลังบ้าน / Admin',
     filterWeb: 'เว็บไซต์องค์กร',
     filterMobile: 'แอปมือถือ (Flutter)',
+    filterGame: 'เกม 3D (Unity)',
+    btnWatchVideo: 'ดูตัวอย่างเกมบน YouTube ↗',
+    btnPlayTrailer: 'ดูวิดีโอตัวอย่าง',
     actKicker: 'LEADERSHIP · IT SUPPORT · MEDIA · EVENTS',
     actTitle: 'กิจกรรม การประสานงาน งานไอที และงานผลิตสื่อ',
     actSubtitle:
@@ -87,6 +96,12 @@ const I18N = {
     navSkills: 'Skills',
     navContact: 'Contact',
     btnResumeNav: 'Resume PDF',
+    cvCoordTitle: 'Coordinator & Admin Resume (TH)',
+    cvCoordSub: 'Coordination · Admin · IT Support & Media',
+    cvDevThTitle: 'Software Developer Resume (TH)',
+    cvDevThSub: 'Full-Stack · Frontend · Mobile (Thai)',
+    cvDevEnTitle: 'Software Engineer CV (EN)',
+    cvDevEnSub: 'Senior Frontend & Full-Stack (English)',
     heroBadge: 'Available · Yala / Pattani · Onsite or Remote',
     heroGreeting: 'Faisorn Hehduereh',
     heroSubName: 'นายฟัยศรน์ เฮะดือเระ',
@@ -116,6 +131,9 @@ const I18N = {
     filterBackoffice: 'Back-Office / Admin',
     filterWeb: 'Corporate Web',
     filterMobile: 'Mobile App (Flutter)',
+    filterGame: '3D Game (Unity)',
+    btnWatchVideo: 'Watch Trailer on YouTube ↗',
+    btnPlayTrailer: 'Watch Trailer',
     actKicker: 'LEADERSHIP · IT SUPPORT · MEDIA · EVENTS',
     actTitle: 'Leadership, IT Support, Networking & Media Production',
     actSubtitle:
@@ -371,6 +389,22 @@ const ENTERPRISE_PROJECTS = [
       { src: 'assets/images/absolute-health-2.jpg', caption: { th: 'แดชบอร์ดภาพรวมสต็อก แจ้งเตือนสินค้าใกล้หมดและใกล้หมดอายุ', en: 'Inventory overview with low-stock and expiration alerts' } },
       { src: 'assets/images/absolute-health-1.jpg', caption: { th: 'หน้าจัดการตู้จัดเก็บสินค้าในคลัง', en: 'Warehouse storage container management view' } }
     ]
+  },
+  {
+    id: 'when-i-sleep',
+    category: 'game',
+    catLabel: { th: 'เกม 3D · โปรเจกต์จบ (Unity & C#)', en: '3D Game · Graduation Project (Unity & C#)' },
+    title: { th: 'When I Sleep — เกมผจญภัย 3D (Unity / C#)', en: 'When I Sleep — 3D Adventure Game (Unity / C#)' },
+    desc: {
+      th: 'โปรเจกต์จบระดับปริญญาตรี พัฒนาเกม 3 มิติแนว Platformer / Adventure ด้วย Unity Engine และภาษา C# ออกแบบระบบควบคุมตัวละคร ระบบพลังชีวิต-สตามินา เก็บคะแนน และด่านผจญภัย Low-Poly พร้อมตัดต่อวิดีโอเทรลเลอร์เอง',
+      en: 'University graduation project: a stylized low-poly 3D platformer/adventure game built with Unity Engine and C#, featuring character controls, health/stamina HUD, scoring mechanics, and a self-edited game trailer.'
+    },
+    tags: ['Unity 3D', 'C#', 'Game Development', 'Video Trailer'],
+    youtubeId: 'I6EHXahvBKU',
+    videoUrl: 'https://www.youtube.com/watch?v=I6EHXahvBKU',
+    images: [
+      { src: 'https://img.youtube.com/vi/I6EHXahvBKU/hqdefault.jpg', caption: { th: 'วิดีโอตัวอย่างเกม "When I Sleep" (คลิกเล่นได้ทันที)', en: 'Official trailer for "When I Sleep" 3D Game' } }
+    ]
   }
 ];
 
@@ -528,6 +562,7 @@ const SKILL_GROUPS = [
       'WebSocket / Socket.IO',
       'Java (Adobe AEM)',
       'Spring Boot',
+      'Unity 3D',
       'C# / C++',
       'Zustand',
       'Redux',
@@ -690,7 +725,7 @@ function renderEnterpriseProjects() {
           </div>`
         : `<div class="project-thumb">
             <img src="${proj.images[0].src}" alt="${t(proj.title)}" loading="lazy" />
-            <span class="media-count">${formatPhotoCount(proj.images.length)}</span>
+            <span class="media-count">${proj.youtubeId ? '▶ YouTube' : formatPhotoCount(proj.images.length)}</span>
           </div>`;
 
       return `
@@ -704,7 +739,7 @@ function renderEnterpriseProjects() {
             ${proj.tags.map((tag) => `<span class="tag">${tag}</span>`).join('')}
           </div>
           <div class="project-footer">
-            <span>${I18N[currentLang].btnViewGallery}</span>
+            <span>${proj.youtubeId ? I18N[currentLang].btnPlayTrailer : I18N[currentLang].btnViewGallery}</span>
             <span>→</span>
           </div>
         </div>
@@ -794,6 +829,7 @@ function renderSkills() {
 
 /* Lightbox Modal */
 const modal = document.getElementById('lightboxModal');
+const viewerStage = document.querySelector('.viewer-stage');
 const modalMainImg = document.getElementById('modalMainImg');
 const modalBadge = document.getElementById('modalBadge');
 const modalTitle = document.getElementById('modalTitle');
@@ -819,12 +855,25 @@ function openLightbox(item, startIdx = 0) {
   if (item.liveUrl) {
     linksHtml += `<a href="${item.liveUrl}" target="_blank" rel="noopener" class="btn btn-primary btn-sm">${I18N[currentLang].btnOpenApp}</a>`;
   }
+  if (item.videoUrl) {
+    linksHtml += `<a href="${item.videoUrl}" target="_blank" rel="noopener" class="btn btn-primary btn-sm">${I18N[currentLang].btnWatchVideo}</a>`;
+  }
   if (item.repoUrl) {
     linksHtml += `<a href="${item.repoUrl}" target="_blank" rel="noopener" class="btn btn-outline btn-sm">${I18N[currentLang].btnViewRepo}</a>`;
   }
   modalLinks.innerHTML = linksHtml;
 
-  updateLightboxSlide();
+  if (item.youtubeId) {
+    viewerStage.innerHTML = `<iframe src="https://www.youtube.com/embed/${item.youtubeId}?rel=0" title="${t(item.title)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`;
+    viewerPrev.classList.add('hidden');
+    viewerNext.classList.add('hidden');
+    modalCaption.textContent = t(modalImages[0]?.caption || '');
+    modalCounter.textContent = 'YouTube';
+    modalThumbs.innerHTML = '';
+  } else {
+    viewerStage.innerHTML = `<img id="modalMainImg" src="" alt="" />`;
+    updateLightboxSlide();
+  }
   modal.classList.add('open');
   modal.setAttribute('aria-hidden', 'false');
   document.body.style.overflow = 'hidden';
@@ -834,8 +883,10 @@ function updateLightboxSlide() {
   const current = modalImages[modalIndex];
   if (!current) return;
 
-  modalMainImg.src = current.src;
-  modalMainImg.alt = t(current.caption || '');
+  const imgEl = document.getElementById('modalMainImg');
+  if (!imgEl) return;
+  imgEl.src = current.src;
+  imgEl.alt = t(current.caption || '');
   modalCaption.textContent = t(current.caption || '');
   modalCounter.textContent = `${modalIndex + 1} / ${modalImages.length}`;
 
@@ -866,6 +917,7 @@ function updateLightboxSlide() {
 function closeLightbox() {
   modal.classList.remove('open');
   modal.setAttribute('aria-hidden', 'true');
+  viewerStage.innerHTML = `<img id="modalMainImg" src="" alt="" />`;
   document.body.style.overflow = '';
 }
 
@@ -914,6 +966,31 @@ menuToggle.addEventListener('click', () => {
 });
 navLinks.querySelectorAll('a').forEach((a) => {
   a.addEventListener('click', () => navLinks.classList.remove('open'));
+});
+
+/* Resume Dropdowns */
+const resumeDropdowns = document.querySelectorAll('.resume-dropdown');
+resumeDropdowns.forEach((dropdown) => {
+  const trigger = dropdown.querySelector('.resume-dropdown-trigger');
+  trigger.addEventListener('click', (e) => {
+    e.stopPropagation();
+    const isOpen = dropdown.classList.contains('open');
+    resumeDropdowns.forEach((d) => {
+      d.classList.remove('open');
+      d.querySelector('.resume-dropdown-trigger').setAttribute('aria-expanded', 'false');
+    });
+    if (!isOpen) {
+      dropdown.classList.add('open');
+      trigger.setAttribute('aria-expanded', 'true');
+    }
+  });
+});
+
+document.addEventListener('click', () => {
+  resumeDropdowns.forEach((d) => {
+    d.classList.remove('open');
+    d.querySelector('.resume-dropdown-trigger').setAttribute('aria-expanded', 'false');
+  });
 });
 
 /* Copy Toast */
