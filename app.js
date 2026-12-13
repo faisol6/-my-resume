@@ -483,28 +483,124 @@ const EXPERIENCES = [
 const SKILL_GROUPS = [
   {
     icon: '💻',
-    title: { th: 'พัฒนาเว็บไซต์ & Frontend', en: 'Web & Frontend Development' },
-    items: ['React', 'Next.js', 'TypeScript', 'JavaScript (ES6+)', 'HTML5 / CSS3', 'Tailwind CSS', 'MUI', 'Ant Design', 'PWA', 'REST & GraphQL']
+    title: { th: 'พัฒนาเว็บไซต์ & Frontend', en: 'Frontend & UI Engineering' },
+    items: [
+      'React',
+      'Next.js',
+      'TypeScript',
+      'JavaScript (ES6+)',
+      'HTML5',
+      'CSS3 / SCSS / LESS',
+      'Tailwind CSS',
+      'MUI (Material UI)',
+      'Ant Design',
+      'Styled-Components',
+      'PWA',
+      'i18next'
+    ]
   },
   {
     icon: '📱',
-    title: { th: 'แอปมือถือ & Backend', en: 'Mobile & Backend' },
-    items: ['Flutter (Dart)', 'React Native', 'Android & iOS Release', 'Node.js', 'NestJS', 'PostgreSQL / SQL', 'Docker', 'Git / GitHub', 'Vercel / GitHub Pages']
+    title: { th: 'แอปมือถือ & แพลตฟอร์ม (Mobile & LINE)', en: 'Mobile & Cross-Platform' },
+    items: [
+      'React Native',
+      'Flutter',
+      'Dart',
+      'Provider',
+      'Dio',
+      'Method Channel',
+      'Android & iOS Build / Release',
+      'LINE LIFF',
+      'LINE OA'
+    ]
+  },
+  {
+    icon: '⚙️',
+    title: { th: 'Backend, API & State Management', en: 'Backend, API & State Management' },
+    items: [
+      'Node.js',
+      'NestJS',
+      'BFF (Backend-for-Frontend)',
+      'PostgreSQL',
+      'SQL',
+      'RESTful APIs',
+      'GraphQL (Apollo)',
+      'WebSocket / Socket.IO',
+      'Java (Adobe AEM)',
+      'Spring Boot',
+      'C# / C++',
+      'Zustand',
+      'Redux',
+      'TanStack React Query',
+      'Axios'
+    ]
+  },
+  {
+    icon: '☁️',
+    title: { th: 'Cloud, DevOps, Testing & AI Workflow', en: 'Cloud, DevOps, Testing & AI Workflow' },
+    items: [
+      'AWS',
+      'Azure',
+      'Docker',
+      'Adobe Experience Manager (AEM)',
+      'Jest (Unit Testing)',
+      'Git / GitHub',
+      'Bitbucket / SourceTree',
+      'Postman',
+      'Swagger API',
+      'Kibana',
+      'Jira',
+      'Confluence',
+      'Monday / Slack',
+      'Draw.io',
+      'Vercel / GitHub Pages',
+      'AI Coding Tools (Gemini, Continue, LLM Workflow)'
+    ]
   },
   {
     icon: '🎬',
     title: { th: 'ตัดต่อวิดีโอ & ผลิตสื่อดิจิทัล', en: 'Video Editing & Media Production' },
     items: {
-      th: ['Adobe Premiere Pro', 'Adobe After Effects', 'Canva', 'Figma', 'ถ่ายภาพกิจกรรม', 'ออกแบบโปสเตอร์ / แบนเนอร์', 'สื่อประชาสัมพันธ์ออนไลน์'],
-      en: ['Adobe Premiere Pro', 'Adobe After Effects', 'Canva', 'Figma', 'Event Photography', 'Poster & Banner Design', 'Digital Publicity']
+      th: [
+        'Adobe Premiere Pro',
+        'Adobe After Effects',
+        'Canva',
+        'Figma',
+        'ถ่ายภาพกิจกรรม',
+        'ออกแบบโปสเตอร์ / แบนเนอร์',
+        'สื่อประชาสัมพันธ์ออนไลน์'
+      ],
+      en: [
+        'Adobe Premiere Pro',
+        'Adobe After Effects',
+        'Canva',
+        'Figma',
+        'Event Photography',
+        'Poster & Banner Design',
+        'Digital Publicity'
+      ]
     }
   },
   {
     icon: '🛠️',
     title: { th: 'งานไอที เครือข่าย & ประสานงาน', en: 'IT Operations, Networking & Coordination' },
     items: {
-      th: ['ซ่อมบำรุงคอมพิวเตอร์', 'ลง Windows & โปรแกรม', 'วางระบบ Network งานกิจกรรม', 'Google Sheets / Excel', 'จัดทำเอกสาร & รายงาน', 'ประสานงานและกำกับทีม', 'AI Tools Workflow'],
-      en: ['PC Repair & Maintenance', 'Windows & Software Setup', 'Event Network Infrastructure', 'Google Sheets / Excel', 'Documentation & Reporting', 'Team Coordination', 'AI Tools Workflow']
+      th: [
+        'ซ่อมบำรุงคอมพิวเตอร์',
+        'ลง Windows & โปรแกรม',
+        'วางระบบ Network งานกิจกรรม',
+        'Google Sheets / Excel',
+        'จัดทำเอกสาร & รายงาน',
+        'ประสานงานและกำกับทีม'
+      ],
+      en: [
+        'PC Repair & Maintenance',
+        'Windows & Software Setup',
+        'Event Network Infrastructure',
+        'Google Sheets / Excel',
+        'Documentation & Reporting',
+        'Team Coordination'
+      ]
     }
   }
 ];
