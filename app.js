@@ -10,6 +10,9 @@ const I18N = {
     btnResumeNav: 'เรซูเม่ PDF',
     heroBadge: 'พร้อมเริ่มงาน · ยะลา / ปัตตานี · 100% Onsite หรือ Remote',
     heroGreeting: 'นายฟัยศรน์ เฮะดือเระ',
+    heroSubName: 'Faisorn Hehduereh',
+    footerName: 'ฟัยศรน์ เฮะดือเระ (Faisorn Hehduereh)',
+    qlSalah: 'Salah App — แอปเวลาละหมาด (Live)',
     heroRole: 'นักพัฒนาเว็บและแอปพลิเคชัน (6+ ปี) · งานประสานงานไอที วางระบบเครือข่าย และผลิตสื่อดิจิทัล',
     heroDesc:
       'บัณฑิตวิทยาศาสตรบัณฑิต สาขาเทคโนโลยีสารสนเทศและการสื่อสาร (ICT) ม.อ. ปัตตานี (เกรดเฉลี่ย 3.23) มีประสบการณ์พัฒนาเว็บและแอปพลิเคชันให้องค์กรชั้นนำอย่าง <strong>SCB, AIS และ CP ALL (7-Eleven)</strong> ควบคู่กับความสามารถด้าน <strong>ตัดต่อวิดีโอ (Premiere Pro, After Effects), ออกแบบสื่อ (Canva), ซ่อมบำรุงคอมพิวเตอร์ วางระบบเครือข่าย และประสานงานจัดกิจกรรม</strong> ในฐานะอดีตประธานชมรมไอที ม.อ. ปัตตานี',
@@ -85,6 +88,9 @@ const I18N = {
     btnResumeNav: 'Resume PDF',
     heroBadge: 'Available · Yala / Pattani · Onsite or Remote',
     heroGreeting: 'Faisorn Hehduereh',
+    heroSubName: 'นายฟัยศรน์ เฮะดือเระ',
+    footerName: 'Faisorn Hehduereh',
+    qlSalah: 'Salah App — Prayer Times & Quran (Live)',
     heroRole: 'Web & Mobile Developer (6+ Yrs) · IT Operations, Networking & Digital Media Coordinator',
     heroDesc:
       'B.Sc. in Information and Communication Technology (ICT), Prince of Songkla University Pattani (GPAX 3.23). 6+ years building enterprise web and mobile applications for <strong>SCB, AIS, and CP ALL (7-Eleven)</strong>, combined with hands-on skills in <strong>video editing (Premiere Pro, After Effects), graphic design (Canva), PC maintenance, event networking, and team coordination</strong> as former President of IT Club PSU Pattani.',
@@ -457,12 +463,18 @@ const SKILL_GROUPS = [
   {
     icon: '🎬',
     title: { th: 'ตัดต่อวิดีโอ & ผลิตสื่อดิจิทัล', en: 'Video Editing & Media Production' },
-    items: ['Adobe Premiere Pro', 'Adobe After Effects', 'Canva', 'Figma', 'ถ่ายภาพกิจกรรม', 'ออกแบบโปสเตอร์ / แบนเนอร์', 'สื่อประชาสัมพันธ์ออนไลน์']
+    items: {
+      th: ['Adobe Premiere Pro', 'Adobe After Effects', 'Canva', 'Figma', 'ถ่ายภาพกิจกรรม', 'ออกแบบโปสเตอร์ / แบนเนอร์', 'สื่อประชาสัมพันธ์ออนไลน์'],
+      en: ['Adobe Premiere Pro', 'Adobe After Effects', 'Canva', 'Figma', 'Event Photography', 'Poster & Banner Design', 'Digital Publicity']
+    }
   },
   {
     icon: '🛠️',
     title: { th: 'งานไอที เครือข่าย & ประสานงาน', en: 'IT Operations, Networking & Coordination' },
-    items: ['ซ่อมบำรุงคอมพิวเตอร์', 'ลง Windows & โปรแกรม', 'วางระบบ Network งานกิจกรรม', 'Google Sheets / Excel', 'จัดทำเอกสาร & รายงาน', 'ประสานงานและกำกับทีม', 'AI Tools Workflow']
+    items: {
+      th: ['ซ่อมบำรุงคอมพิวเตอร์', 'ลง Windows & โปรแกรม', 'วางระบบ Network งานกิจกรรม', 'Google Sheets / Excel', 'จัดทำเอกสาร & รายงาน', 'ประสานงานและกำกับทีม', 'AI Tools Workflow'],
+      en: ['PC Repair & Maintenance', 'Windows & Software Setup', 'Event Network Infrastructure', 'Google Sheets / Excel', 'Documentation & Reporting', 'Team Coordination', 'AI Tools Workflow']
+    }
   }
 ];
 
@@ -473,6 +485,11 @@ let modalIndex = 0;
 
 function t(obj) {
   return typeof obj === 'string' ? obj : obj[currentLang] || obj.th;
+}
+
+function formatPhotoCount(count) {
+  if (currentLang === 'th') return `${count} ภาพ`;
+  return `${count} ${count === 1 ? 'photo' : 'photos'}`;
 }
 
 function applyStaticTranslations() {
@@ -498,7 +515,7 @@ function renderLiveApps() {
       <div class="featured-media" data-open-live="${app.id}">
         <img src="${app.images[0].src}" alt="${t(app.title)}" loading="lazy" />
         <span class="media-pill">● ${t(app.badge)}</span>
-        <span class="media-count">🖼️ ${app.images.length} ${I18N[currentLang].photosUnit}</span>
+        <span class="media-count">🖼️ ${formatPhotoCount(app.images.length)}</span>
       </div>
       <div class="featured-body">
         <h3>${t(app.title)}</h3>
@@ -542,11 +559,11 @@ function renderEnterpriseProjects() {
               .slice(0, 2)
               .map((img) => `<img src="${img.src}" alt="${t(proj.title)}" loading="lazy" />`)
               .join('')}
-            <span class="media-count">${proj.images.length} ${I18N[currentLang].photosUnit}</span>
+            <span class="media-count">${formatPhotoCount(proj.images.length)}</span>
           </div>`
         : `<div class="project-thumb">
             <img src="${proj.images[0].src}" alt="${t(proj.title)}" loading="lazy" />
-            <span class="media-count">${proj.images.length} ${I18N[currentLang].photosUnit}</span>
+            <span class="media-count">${formatPhotoCount(proj.images.length)}</span>
           </div>`;
 
       return `
@@ -641,7 +658,7 @@ function renderSkills() {
         <h3>${t(group.title)}</h3>
       </div>
       <div class="skill-pills">
-        ${group.items.map((item) => `<span class="skill-pill">${item}</span>`).join('')}
+        ${(Array.isArray(group.items) ? group.items : group.items[currentLang]).map((item) => `<span class="skill-pill">${item}</span>`).join('')}
       </div>
     </div>
   `
