@@ -2019,11 +2019,15 @@ body[data-zone="night"] .boss-dragon {
   .journey-stage {
     height: auto;
     min-height: 100dvh;
-    padding-top: 94px;
+    padding-top: 102px;
     padding-bottom: calc(64px + env(safe-area-inset-bottom, 0px));
     overflow-x: hidden;
     overflow-y: visible;
     justify-content: flex-start;
+  }
+
+  .celestial-body {
+    opacity: 0.32;
   }
 
   .scenery-layer {
