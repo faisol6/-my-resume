@@ -810,7 +810,7 @@ function renderStop(animate = false) {
   const knightEl = document.getElementById('knightRider');
   const isMobile = window.innerWidth <= 720;
   const isStacked = window.innerWidth <= 1080;
-  const knightLeft = isMobile ? 3 + ratio * 34 : 5 + ratio * 52; // smooth gallop up to facing the Dragon at right
+  const knightLeft = isMobile ? 3 + ratio * 34 : 5 + ratio * 57; // smooth gallop right up to face the Dragon
   knightEl.style.left = `${knightLeft}%`;
   if (isStacked && animate) {
     window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -1483,12 +1483,16 @@ function triggerDragonBattle() {
   const knight = document.getElementById('knightRider');
   const dragon = document.getElementById('bossDragon');
   const isMobile = window.innerWidth <= 720;
-  const restLeft = isMobile ? '37%' : '57%';
-  const strikeLeft = isMobile ? '54%' : '74%';
+  const restLeft = isMobile ? '37%' : '62%';
 
-  // Lunge right into the Dragon and slash!
+  // Measure actual Dragon position so the Knight lunges right into its face on ANY screen width (even 1920px / 4K)
+  const dockRect = knight.parentElement.getBoundingClientRect();
+  const dragonRect = dragon.getBoundingClientRect();
+  const knightRect = knight.getBoundingClientRect();
+  const strikePx = Math.max(0, dragonRect.left - dockRect.left - knightRect.width + 48);
+
   knight.classList.add('attacking');
-  knight.style.left = strikeLeft;
+  knight.style.left = `${strikePx}px`;
   triggerKnightCharge();
 
   setTimeout(() => {
@@ -1506,7 +1510,7 @@ function triggerDragonBattle() {
 
   setTimeout(() => {
     knight.style.left = restLeft;
-  }, 560);
+  }, 580);
 
   setTimeout(() => {
     knight.classList.remove('attacking');
