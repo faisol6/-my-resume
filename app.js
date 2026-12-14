@@ -808,8 +808,12 @@ function renderStop(animate = false) {
   document.getElementById('railSleepers').style.backgroundPosition = `${-Math.round(ratio * 1800)}px 0`;
 
   const knightEl = document.getElementById('knightRider');
-  const knightLeft = 5 + ratio * 52; // smooth gallop up to facing the Dragon at right
+  const isMobile = window.innerWidth <= 720;
+  const knightLeft = isMobile ? 3 + ratio * 34 : 5 + ratio * 52; // smooth gallop up to facing the Dragon at right
   knightEl.style.left = `${knightLeft}%`;
+  if (isMobile && animate) {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
   if (animate) {
     knightEl.classList.add('charging');
     setTimeout(() => knightEl.classList.remove('charging'), 450);
@@ -1475,14 +1479,38 @@ function triggerKnightCharge() {
 }
 
 function triggerDragonBattle() {
-  triggerKnightCharge();
-  dragonSlain = !dragonSlain;
+  const knight = document.getElementById('knightRider');
   const dragon = document.getElementById('bossDragon');
-  dragon.classList.toggle('slain', dragonSlain);
-  applyUIText();
-  if (STOPS[currentStop].type === 'contact') {
-    renderLeftQuickActions(STOPS[currentStop]);
-  }
+  const isMobile = window.innerWidth <= 720;
+  const restLeft = isMobile ? '37%' : '57%';
+  const strikeLeft = isMobile ? '54%' : '74%';
+
+  // Lunge right into the Dragon and slash!
+  knight.classList.add('attacking');
+  knight.style.left = strikeLeft;
+  triggerKnightCharge();
+
+  setTimeout(() => {
+    dragon.classList.remove('hit');
+    void dragon.offsetWidth;
+    dragon.classList.add('hit');
+
+    dragonSlain = !dragonSlain;
+    dragon.classList.toggle('slain', dragonSlain);
+    applyUIText();
+    if (STOPS[currentStop].type === 'contact') {
+      renderLeftQuickActions(STOPS[currentStop]);
+    }
+  }, 240);
+
+  setTimeout(() => {
+    knight.style.left = restLeft;
+  }, 560);
+
+  setTimeout(() => {
+    knight.classList.remove('attacking');
+    dragon.classList.remove('hit');
+  }, 1050);
 }
 
 document.getElementById('knightRider').addEventListener('click', () => {
@@ -1492,10 +1520,11 @@ document.getElementById('knightRider').addEventListener('click', () => {
 
 document.getElementById('bossDragon').addEventListener('click', triggerDragonBattle);
 
-// Mouse Wheel Scroll-to-Ride (ignores internal ticket scroll when ticket can scroll)
+// Mouse Wheel Scroll-to-Ride (full desktop 2-column mode only; stacked/mobile scrolls naturally)
 window.addEventListener(
   'wheel',
   (e) => {
+    if (window.innerWidth <= 1080) return;
     if (modal.classList.contains('open') || overviewDrawer.classList.contains('open')) return;
     const ticketBody = e.target.closest('.ticket-body');
     if (ticketBody) {
