@@ -809,9 +809,10 @@ function renderStop(animate = false) {
 
   const knightEl = document.getElementById('knightRider');
   const isMobile = window.innerWidth <= 720;
+  const isStacked = window.innerWidth <= 1080;
   const knightLeft = isMobile ? 3 + ratio * 34 : 5 + ratio * 52; // smooth gallop up to facing the Dragon at right
   knightEl.style.left = `${knightLeft}%`;
-  if (isMobile && animate) {
+  if (isStacked && animate) {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
   if (animate) {
@@ -1520,26 +1521,34 @@ document.getElementById('knightRider').addEventListener('click', () => {
 
 document.getElementById('bossDragon').addEventListener('click', triggerDragonBattle);
 
-// Mouse Wheel Scroll-to-Ride (full desktop 2-column mode only; stacked/mobile scrolls naturally)
+// Mouse Wheel Scroll-to-Ride (edge-aware in stacked/split-screen mode so you can read & still scroll to next stop)
 window.addEventListener(
   'wheel',
   (e) => {
-    if (window.innerWidth <= 1080) return;
     if (modal.classList.contains('open') || overviewDrawer.classList.contains('open')) return;
-    const ticketBody = e.target.closest('.ticket-body');
-    if (ticketBody) {
-      const canScrollDown = ticketBody.scrollTop + ticketBody.clientHeight < ticketBody.scrollHeight - 2;
-      const canScrollUp = ticketBody.scrollTop > 2;
-      if ((e.deltaY > 0 && canScrollDown) || (e.deltaY < 0 && canScrollUp)) return;
-    }
     if (Math.abs(e.deltaY) < 22 || wheelLocked) return;
+
+    if (window.innerWidth <= 1080) {
+      const atBottom = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 6;
+      const atTop = window.scrollY <= 6;
+      if (e.deltaY > 0 && !atBottom) return;
+      if (e.deltaY < 0 && !atTop) return;
+    } else {
+      const ticketBody = e.target.closest('.ticket-body');
+      if (ticketBody) {
+        const canScrollDown = ticketBody.scrollTop + ticketBody.clientHeight < ticketBody.scrollHeight - 2;
+        const canScrollUp = ticketBody.scrollTop > 2;
+        if ((e.deltaY > 0 && canScrollDown) || (e.deltaY < 0 && canScrollUp)) return;
+      }
+    }
+
     wheelLocked = true;
     stopAutoPlay();
     if (e.deltaY > 0) goToStop(currentStop + 1);
     else goToStop(currentStop - 1);
     setTimeout(() => {
       wheelLocked = false;
-    }, 520);
+    }, 580);
   },
   { passive: true }
 );
