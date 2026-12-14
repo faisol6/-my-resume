@@ -3,427 +3,326 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ฟัยศรน์ เฮะดือเระ | Portfolio — Web, Mobile, IT & Media</title>
-  <meta name="description" content="แฟ้มสะสมผลงาน นายฟัยศรน์ เฮะดือเระ (Faisorn Hehduereh) — นักพัฒนาเว็บและแอปพลิเคชัน ประสบการณ์กว่า 6 ปี (SCB, AIS, CP ALL) พร้อมทักษะงานไอที เครือข่าย ผลิตสื่อ และประสานงานกิจกรรม" />
-  <meta property="og:title" content="ฟัยศรน์ เฮะดือเระ | Portfolio" />
+  <title>FAISORN // EXPRESS — Interactive Portfolio</title>
+  <meta name="description" content="แฟ้มสะสมผลงานแบบ Interactive ของ นายฟัยศรน์ เฮะดือเระ (Faisorn Hehduereh) — นักพัฒนาเว็บและแอปพลิเคชัน 6+ ปี (SCB, AIS, 7-Eleven) พร้อมทักษะงานไอที เครือข่าย ผลิตสื่อ และประสานงานกิจกรรม" />
+  <meta property="og:title" content="FAISORN // EXPRESS — Interactive Portfolio" />
   <meta property="og:description" content="Web & Mobile Developer (6+ ปี) · IT Operations, Media Production & Event Coordinator" />
   <meta property="og:type" content="website" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
-<body>
-  <!-- Navigation -->
-  <header class="navbar" id="navbar">
-    <div class="container nav-inner">
-      <a href="#top" class="brand">
-        <span class="brand-mark">FH</span>
-        <span class="brand-text">
-          <strong data-i18n="brandName">ฟัยศรน์ เฮะดือเระ</strong>
-          <small>Portfolio</small>
+<body data-zone="dawn">
+  <!-- Top Control Deck / Station HUD -->
+  <header class="hud-header" id="hudHeader">
+    <div class="hud-inner">
+      <button type="button" class="hud-brand" id="brandReset" title="Back to Station 01">
+        <span class="brand-badge">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="4" y="4" width="16" height="13" rx="3" />
+            <path d="M4 11h16" />
+            <path d="M12 4v7" />
+            <circle cx="8" cy="14.5" r="1" fill="currentColor" />
+            <circle cx="16" cy="14.5" r="1" fill="currentColor" />
+            <path d="M8 17l-2 4" />
+            <path d="M16 17l2 4" />
+            <path d="M6.5 20h11" />
+          </svg>
         </span>
-      </a>
+        <span class="brand-copy">
+          <strong>FAISORN<span class="brand-slash">//</span>EXP</strong>
+          <small data-i18n="brandSub">PORTFOLIO EXPRESS · LINE 06</small>
+        </span>
+      </button>
 
-      <nav class="nav-links" id="navLinks">
-        <a href="#live-apps" data-i18n="navLive">ผลงานออนไลน์</a>
-        <a href="#projects" data-i18n="navProjects">ผลงานระบบ &amp; แอป</a>
-        <a href="#activities" data-i18n="navActivities">กิจกรรม &amp; งานสื่อ</a>
-        <a href="#experience" data-i18n="navExperience">ประสบการณ์</a>
-        <a href="#skills" data-i18n="navSkills">ทักษะ</a>
-        <a href="#contact" data-i18n="navContact">ติดต่อ</a>
+      <!-- Zone Jump Navigation -->
+      <nav class="zone-tabs" id="zoneTabs" aria-label="Journey Stations">
+        <button type="button" class="zone-tab active" data-zone-jump="0">
+          <span class="tab-code">01</span>
+          <span data-i18n="tabIntro">แนะนำตัว</span>
+        </button>
+        <button type="button" class="zone-tab" data-zone-jump="2">
+          <span class="tab-code">02</span>
+          <span data-i18n="tabLive">แอปออนไลน์</span>
+        </button>
+        <button type="button" class="zone-tab" data-zone-jump="5">
+          <span class="tab-code">03</span>
+          <span data-i18n="tabProjects">ผลงานระบบ</span>
+        </button>
+        <button type="button" class="zone-tab" data-zone-jump="9">
+          <span class="tab-code">04</span>
+          <span data-i18n="tabExp">กิจกรรม &amp; งาน</span>
+        </button>
+        <button type="button" class="zone-tab" data-zone-jump="13">
+          <span class="tab-code">05</span>
+          <span data-i18n="tabContact">ติดต่อ</span>
+        </button>
       </nav>
 
-      <div class="nav-actions">
-        <button class="lang-toggle" id="langToggle" aria-label="Switch language">
-          <span class="lang-pill active" data-lang="th">TH</span>
-          <span class="lang-pill" data-lang="en">EN</span>
-        </button>
-        <div class="resume-dropdown">
-          <button type="button" class="btn btn-sm btn-primary resume-dropdown-trigger" aria-expanded="false">
-            <span data-i18n="btnResumeNav">เรซูเม่ PDF</span>
-            <span class="caret">▾</span>
+      <!-- Journey Controls -->
+      <div class="hud-controls">
+        <div class="nav-step-group">
+          <button type="button" class="ctrl-btn icon-only" id="prevStopBtn" aria-label="Previous stop" title="Previous (←)">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 18l-6-6 6-6"/></svg>
           </button>
-          <div class="resume-dropdown-menu align-right">
-            <a href="assets/docs/Faisorn_Resume_Coordinator_TH.pdf" target="_blank" rel="noopener" class="resume-option">
-              <span class="resume-opt-icon">🗂️</span>
-              <span>
-                <strong data-i18n="cvCoordTitle">ฉบับผู้ประสานงาน &amp; งานทั่วไป (TH)</strong>
-                <small data-i18n="cvCoordSub">ธุรการ · ประสานงานหลักสูตร · ไอที &amp; สื่อ</small>
-              </span>
-            </a>
-            <a href="assets/docs/Faisorn_Resume_Developer_TH.pdf" target="_blank" rel="noopener" class="resume-option">
-              <span class="resume-opt-icon">💻</span>
-              <span>
-                <strong data-i18n="cvDevThTitle">ฉบับโปรแกรมเมอร์ / นักพัฒนา (TH)</strong>
-                <small data-i18n="cvDevThSub">Full-Stack · Frontend · Mobile (ภาษาไทย)</small>
-              </span>
-            </a>
-            <a href="assets/docs/Faisorn_CV_Engineer_EN.pdf" target="_blank" rel="noopener" class="resume-option">
-              <span class="resume-opt-icon">🌐</span>
-              <span>
-                <strong data-i18n="cvDevEnTitle">Software Engineer CV (EN)</strong>
-                <small data-i18n="cvDevEnSub">Senior Frontend &amp; Full-Stack (English)</small>
-              </span>
-            </a>
-          </div>
+          <button type="button" class="ctrl-btn icon-only" id="nextStopBtn" aria-label="Next stop" title="Next (→)">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M9 18l6-6-6-6"/></svg>
+          </button>
         </div>
-        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
-          <span></span><span></span><span></span>
+
+        <button type="button" class="ctrl-btn play-btn" id="autoPlayBtn" aria-pressed="false">
+          <span class="play-icon" id="playIcon">▶</span>
+          <span id="playLabel" data-i18n="btnPlay">เล่นอัตโนมัติ</span>
         </button>
+
+        <button type="button" class="ctrl-btn icon-only" id="soundToggleBtn" aria-pressed="false" title="Sound FX">
+          <span id="soundIcon">🔇</span>
+        </button>
+
+        <button type="button" class="ctrl-btn overview-btn" id="overviewToggleBtn" aria-pressed="false">
+          <span>⊞</span>
+          <span data-i18n="btnOverview">ดูทั้งหมด</span>
+        </button>
+
+        <button type="button" class="lang-switch" id="langToggle" aria-label="Switch language">
+          <span class="lang-chip active" data-lang="th">TH</span>
+          <span class="lang-chip" data-lang="en">EN</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Secondary Route Strip -->
+    <div class="route-strip">
+      <div class="route-pill">
+        <span class="route-dot"></span>
+        <span id="zoneLabel">ZONE 01 · DAWN — สถานีต้นทาง ยะลา–ปัตตานี</span>
+      </div>
+      <div class="route-progress-wrap">
+        <span class="stop-counter" id="stopCounter">01 / 14</span>
+        <div class="progress-segments" id="progressSegments" role="tablist" aria-label="All 14 stops"></div>
+        <span class="scroll-hint-mini" id="scrollHintText" data-i18n="hintScroll">เลื่อน / ปุ่มลูกศร</span>
       </div>
     </div>
   </header>
 
-  <main id="top">
-    <!-- Hero Section -->
-    <section class="hero">
-      <div class="container hero-grid">
-        <div class="hero-content">
-          <h1 class="hero-title">
-            <span data-i18n="heroGreeting">นายฟัยศรน์ เฮะดือเระ</span>
-            <span class="hero-subtitle-en" data-i18n="heroSubName">Faisorn Hehduereh</span>
-          </h1>
+  <!-- INTERACTIVE TRAIN JOURNEY STAGE -->
+  <main class="journey-stage" id="journeyStage">
+    <!-- Dynamic Scenic Sky & Parallax World -->
+    <div class="scenery-layer" id="sceneryLayer" aria-hidden="true">
+      <div class="sky-gradient"></div>
+      <div class="stars-layer" id="starsLayer"></div>
+      <div class="celestial-body" id="celestialBody"></div>
 
-          <p class="hero-role" data-i18n="heroRole">
-            นักพัฒนาเว็บและแอปพลิเคชัน (6+ ปี) · งานประสานงานไอที วางระบบเครือข่าย และผลิตสื่อดิจิทัล
-          </p>
-
-          <p class="hero-desc" data-i18n="heroDesc">
-            บัณฑิตวิทยาศาสตรบัณฑิต สาขาเทคโนโลยีสารสนเทศและการสื่อสาร (ICT) ม.อ. ปัตตานี (เกรดเฉลี่ย 3.23) มีประสบการณ์พัฒนาเว็บและแอปพลิเคชันให้องค์กรชั้นนำอย่าง <strong>SCB, AIS และ CP ALL (7-Eleven)</strong> ควบคู่กับความสามารถด้าน <strong>ตัดต่อวิดีโอ (Premiere Pro, After Effects), ออกแบบสื่อ (Canva), ซ่อมบำรุงคอมพิวเตอร์ วางระบบเครือข่าย และประสานงานจัดกิจกรรม</strong> ในฐานะอดีตประธานชมรมไอที ม.อ. ปัตตานี
-          </p>
-
-          <div class="hero-cta">
-            <a href="#live-apps" class="btn btn-primary" data-i18n="btnExplore">ดูผลงานทั้งหมด</a>
-            <div class="resume-dropdown">
-              <button type="button" class="btn btn-outline resume-dropdown-trigger" aria-expanded="false">
-                <span data-i18n="btnDownloadCV">ดาวน์โหลดเรซูเม่ (PDF)</span>
-                <span class="caret">▾</span>
-              </button>
-              <div class="resume-dropdown-menu">
-                <a href="assets/docs/Faisorn_Resume_Coordinator_TH.pdf" target="_blank" rel="noopener" class="resume-option">
-                  <span class="resume-opt-icon">🗂️</span>
-                  <span>
-                    <strong data-i18n="cvCoordTitle">ฉบับผู้ประสานงาน &amp; งานทั่วไป (TH)</strong>
-                    <small data-i18n="cvCoordSub">ธุรการ · ประสานงานหลักสูตร · ไอที &amp; สื่อ</small>
-                  </span>
-                </a>
-                <a href="assets/docs/Faisorn_Resume_Developer_TH.pdf" target="_blank" rel="noopener" class="resume-option">
-                  <span class="resume-opt-icon">💻</span>
-                  <span>
-                    <strong data-i18n="cvDevThTitle">ฉบับโปรแกรมเมอร์ / นักพัฒนา (TH)</strong>
-                    <small data-i18n="cvDevThSub">Full-Stack · Frontend · Mobile (ภาษาไทย)</small>
-                  </span>
-                </a>
-                <a href="assets/docs/Faisorn_CV_Engineer_EN.pdf" target="_blank" rel="noopener" class="resume-option">
-                  <span class="resume-opt-icon">🌐</span>
-                  <span>
-                    <strong data-i18n="cvDevEnTitle">Software Engineer CV (EN)</strong>
-                    <small data-i18n="cvDevEnSub">Senior Frontend &amp; Full-Stack (English)</small>
-                  </span>
-                </a>
-              </div>
-            </div>
-            <a href="https://github.com/faisol6" target="_blank" rel="noopener" class="btn btn-ghost">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.92.58.11.79-.25.79-.56 0-.27-.01-1.18-.02-2.14-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.23 2.75.11 3.04.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.39-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
-              <span>GitHub</span>
-            </a>
-          </div>
-
-          <div class="hero-stats">
-            <div class="stat-item">
-              <strong>6+ <span data-i18n="statYearsUnit">ปี</span></strong>
-              <span data-i18n="statYearsLabel">ประสบการณ์พัฒนาซอฟต์แวร์</span>
-            </div>
-            <div class="stat-item">
-              <strong>10+</strong>
-              <span data-i18n="statProjectsLabel">ระบบและแอปใช้งานจริง</span>
-            </div>
-            <div class="stat-item">
-              <strong>3.23</strong>
-              <span data-i18n="statGpaLabel">GPAX วท.บ. ICT ม.อ. ปัตตานี</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="hero-visual">
-          <div class="profile-card">
-            <div class="profile-photo-wrap">
-              <img src="assets/images/profile.jpg" alt="นายฟัยศรน์ เฮะดือเระ (Faisorn Hehduereh)" class="profile-photo" />
-            </div>
-            <div class="profile-meta">
-              <div class="meta-row">
-                <span class="meta-icon">📍</span>
-                <span data-i18n="metaLocation">ยะลา / ปัตตานี, ประเทศไทย</span>
-              </div>
-              <div class="meta-row">
-                <span class="meta-icon">📞</span>
-                <a href="tel:0624370537">062-437-0537</a>
-              </div>
-              <div class="meta-row">
-                <span class="meta-icon">✉️</span>
-                <a href="mailto:faisorn6@gmail.com">faisorn6@gmail.com</a>
-              </div>
-              <div class="meta-row">
-                <span class="meta-icon">🎓</span>
-                <span data-i18n="metaEdu">ม.สงขลานครินทร์ ปัตตานี (ICT)</span>
-              </div>
-            </div>
-          </div>
-        </div>
+      <!-- Clouds -->
+      <div class="clouds-layer" id="cloudsLayer">
+        <div class="cloud c1"></div>
+        <div class="cloud c2"></div>
+        <div class="cloud c3"></div>
+        <div class="cloud c4"></div>
       </div>
-    </section>
 
-    <!-- Featured Live Web Apps -->
-    <section class="section section-alt" id="live-apps">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker" data-i18n="liveKicker">LIVE PRODUCTION APPS</span>
-          <h2 class="section-title" data-i18n="liveTitle">ผลงานเว็บแอปที่เปิดใช้งานออนไลน์ได้จริง</h2>
-          <p class="section-subtitle" data-i18n="liveSubtitle">
-            โปรเจกต์ที่ออกแบบ พัฒนา และ Deploy ขึ้นระบบจริงบน Vercel และ GitHub Pages สามารถคลิกเปิดทดลองใช้งานหรือคลิกดูภาพหน้าจอขนาดใหญ่ได้ทันที
-          </p>
-        </div>
-
-        <div class="featured-grid" id="liveAppsGrid">
-          <!-- Rendered by app.js -->
-        </div>
+      <!-- Parallax Far Mountains / Skyline -->
+      <div class="parallax-band band-far" id="bandFar">
+        <svg class="scenery-svg" viewBox="0 0 2880 340" preserveAspectRatio="none">
+          <!-- Dawn Hills & Mosque Silhouette -->
+          <path class="far-shape" d="M0,340 L0,210 Q180,105 380,190 T780,165 T1180,200 T1560,130 T1980,185 T2420,145 T2880,195 L2880,340 Z" />
+          <!-- Mosque Dome Accent -->
+          <g class="landmark-far" transform="translate(260,118)">
+            <path d="M35,55 Q35,16 62,8 Q89,16 89,55 Z" />
+            <rect x="60" y="0" width="4" height="10" />
+            <rect x="14" y="28" width="12" height="50" rx="2" />
+            <path d="M12,28 L20,15 L28,28 Z" />
+            <rect x="98" y="28" width="12" height="50" rx="2" />
+            <path d="M96,28 L104,15 L112,28 Z" />
+          </g>
+          <!-- City Skyline Towers -->
+          <g class="landmark-far" transform="translate(1060,96)">
+            <rect x="0" y="50" width="48" height="190" rx="3" />
+            <rect x="58" y="20" width="62" height="220" rx="3" />
+            <rect x="130" y="65" width="44" height="175" rx="3" />
+            <rect x="184" y="34" width="54" height="206" rx="3" />
+            <rect x="248" y="75" width="40" height="165" rx="3" />
+          </g>
+          <!-- Signal Tower & Observatory -->
+          <g class="landmark-far" transform="translate(2260,82)">
+            <polygon points="48,18 62,18 76,220 34,220" />
+            <circle cx="55" cy="14" r="7" />
+            <path d="M32,14 Q55,-8 78,14" fill="none" stroke="currentColor" stroke-width="3" opacity="0.55" />
+            <path d="M20,14 Q55,-20 90,14" fill="none" stroke="currentColor" stroke-width="2.5" opacity="0.35" />
+          </g>
+        </svg>
       </div>
-    </section>
 
-    <!-- Enterprise Web & Mobile Projects -->
-    <section class="section" id="projects">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker" data-i18n="projKicker">ENTERPRISE &amp; CLIENT PORTFOLIO</span>
-          <h2 class="section-title" data-i18n="projTitle">ผลงานระบบองค์กร เว็บไซต์ และแอปพลิเคชันมือถือ</h2>
-          <p class="section-subtitle" data-i18n="projSubtitle">
-            ตัวอย่างระบบจริงที่ร่วมพัฒนาทั้ง Back-Office, เว็บไซต์องค์กร, ระบบจัดการคลังสินค้า และแอปพลิเคชัน Flutter / React Native (คลิกที่การ์ดเพื่อดูภาพหน้าจอทั้งหมดของแต่ละโปรเจกต์)
-          </p>
-        </div>
-
-        <div class="filter-bar" id="projectFilters">
-          <button class="filter-btn active" data-filter="all" data-i18n="filterAll">ทั้งหมด</button>
-          <button class="filter-btn" data-filter="backoffice" data-i18n="filterBackoffice">ระบบหลังบ้าน / Admin</button>
-          <button class="filter-btn" data-filter="web" data-i18n="filterWeb">เว็บไซต์องค์กร</button>
-          <button class="filter-btn" data-filter="mobile" data-i18n="filterMobile">แอปมือถือ (Flutter)</button>
-          <button class="filter-btn" data-filter="game" data-i18n="filterGame">เกม 3D (Unity)</button>
-        </div>
-
-        <div class="projects-grid" id="enterpriseGrid">
-          <!-- Rendered by app.js -->
-        </div>
+      <!-- Parallax Mid Trees / Bridges / Studio Structures -->
+      <div class="parallax-band band-mid" id="bandMid">
+        <svg class="scenery-svg" viewBox="0 0 2880 240" preserveAspectRatio="none">
+          <path class="mid-shape" d="M0,240 L0,145 Q220,90 460,140 T960,120 T1440,145 T1940,115 T2420,140 T2880,125 L2880,240 Z" />
+          <!-- Stylized Pine & Palm Groves -->
+          <g class="mid-trees">
+            <polygon points="120,170 144,105 168,170" />
+            <polygon points="162,175 180,122 198,175" />
+            <polygon points="620,168 648,96 676,168" />
+            <polygon points="668,174 688,118 708,174" />
+            <polygon points="1310,172 1336,102 1362,172" />
+            <polygon points="1840,165 1868,94 1896,165" />
+            <polygon points="2490,170 2518,100 2546,170" />
+          </g>
+          <!-- Bridge Arches -->
+          <g class="mid-bridge" transform="translate(820,115)">
+            <rect x="0" y="34" width="380" height="8" rx="3" />
+            <path d="M10,42 Q65,-8 120,42 M130,42 Q185,-8 240,42 M250,42 Q305,-8 360,42" fill="none" stroke="currentColor" stroke-width="5" />
+          </g>
+        </svg>
       </div>
-    </section>
+    </div>
 
-    <!-- Leadership, IT Support, Network & Media Activities -->
-    <section class="section section-alt" id="activities">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker" data-i18n="actKicker">LEADERSHIP · IT SUPPORT · MEDIA · EVENTS</span>
-          <h2 class="section-title" data-i18n="actTitle">กิจกรรม การประสานงาน งานไอที และงานผลิตสื่อ</h2>
-          <p class="section-subtitle" data-i18n="actSubtitle">
-            ประสบการณ์นอกเหนือจากการเขียนโค้ดในฐานะอดีตประธานชมรมไอที ม.อ. ปัตตานี — ทั้งการบริหารทีม ประสานงานคณะ/หน่วยงาน วางระบบเครือข่าย ซ่อมบำรุงคอมพิวเตอร์ และผลิตสื่อประชาสัมพันธ์
-          </p>
-        </div>
+    <!-- Zone Transition Banner (Top-Center, Never Collides With Cards) -->
+    <div class="warp-overlay" id="warpOverlay" aria-hidden="true">
+      <div class="warp-lines"></div>
+      <div class="warp-badge" id="warpBadge">ENTERING ZONE 02</div>
+    </div>
 
-        <div class="activity-highlights">
-          <div class="highlight-card">
-            <div class="highlight-icon">🎬</div>
-            <h3 data-i18n="hlMediaTitle">ผลิตสื่อ &amp; ตัดต่อวิดีโอ</h3>
-            <p data-i18n="hlMediaDesc">ใช้งาน Adobe Premiere Pro, Adobe After Effects และ Canva สำหรับตัดต่อวิดีโอ ทำ Motion Graphic โปสเตอร์ แบนเนอร์ และสื่อประชาสัมพันธ์กิจกรรม</p>
-          </div>
-          <div class="highlight-card">
-            <div class="highlight-icon">🖥️</div>
-            <h3 data-i18n="hlItTitle">IT Clinic &amp; ดูแลระบบ</h3>
-            <p data-i18n="hlItDesc">ซ่อมบำรุงคอมพิวเตอร์ ลง Windows ติดตั้งโปรแกรมพื้นฐานและเฉพาะทาง แก้ไขปัญหาฮาร์ดแวร์/ซอฟต์แวร์ให้แก่นักศึกษาและบุคลากร</p>
-          </div>
-          <div class="highlight-card">
-            <div class="highlight-icon">🌐</div>
-            <h3 data-i18n="hlNetTitle">ประสานงาน &amp; วางระบบ Network งานใหญ่</h3>
-            <p data-i18n="hlNetDesc">กำกับทีมและประสานงานจัดการแข่งขัน ROV E-Sport จ.ปัตตานี (ร่วมกับ TrueMove H) รวมถึงจัดวางผังสถานที่และระบบเครือข่ายเพื่อความเสถียรให้งานของคณะต่างๆ</p>
-          </div>
-        </div>
-
-        <div class="gallery-grid" id="activityGallery">
-          <!-- Rendered by app.js -->
-        </div>
-
-        <div class="activity-footer">
-          <a href="https://www.facebook.com/it.psupattani/photos" target="_blank" rel="noopener" class="btn btn-outline btn-sm" data-i18n="btnClubFb">
-            ดูภาพกิจกรรมเพิ่มเติมที่เพจ ชมรมไอที ม.อ. ปัตตานี ↗
-          </a>
-        </div>
+    <!-- Stage Content (Two-Column Editorial + Boarding-Pass Ticket Card) -->
+    <div class="stage-content" id="stageContent">
+      <div class="stage-left" id="stageLeft">
+        <div class="station-eyebrow" id="stationEyebrow">STN 01 · YALA — PATTANI</div>
+        <h1 class="station-headline" id="stationHeadline">สวัสดีครับ ผมฟัยศรน์</h1>
+        <p class="station-summary" id="stationSummary"></p>
+        <div class="station-quick-actions" id="stationQuickActions"></div>
       </div>
-    </section>
 
-    <!-- Work Experience & Education -->
-    <section class="section" id="experience">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker" data-i18n="expKicker">CAREER &amp; EDUCATION</span>
-          <h2 class="section-title" data-i18n="expTitle">ประวัติการทำงานและการศึกษา</h2>
-        </div>
-
-        <div class="exp-layout">
-          <div class="timeline" id="experienceList">
-            <!-- Rendered by app.js -->
-          </div>
-
-          <aside class="edu-sidebar">
-            <div class="edu-card">
-              <span class="edu-badge" data-i18n="eduBadge">การศึกษา</span>
-              <h3 data-i18n="eduDegree">วิทยาศาสตรบัณฑิต (วท.บ.)</h3>
-              <p class="edu-major" data-i18n="eduMajor">สาขาเทคโนโลยีสารสนเทศและการสื่อสาร (ICT)</p>
-              <p class="edu-uni" data-i18n="eduUni">คณะวิทยาการสื่อสาร มหาวิทยาลัยสงขลานครินทร์ วิทยาเขตปัตตานี</p>
-              <div class="edu-meta">
-                <span>🎓 2016 – 2020 (พ.ศ. 2559 – 2563)</span>
-                <strong>GPAX 3.23</strong>
-              </div>
-              <div class="edu-role-note">
-                <strong data-i18n="eduClubRole">กิจกรรมระหว่างศึกษา</strong>
-                <p data-i18n="eduClubDesc">ประธานชมรมไอที ม.อ. ปัตตานี (IT Club PSU Pattani) — จัดโครงการ IT Clinic, งานแข่งขัน E-Sport และดูแลระบบเครือข่ายงานกิจกรรมของคณะ</p>
-              </div>
-            </div>
-
-            <div class="edu-card quick-links-card">
-              <h3 data-i18n="qlTitle">ลิงก์สำคัญ &amp; เอกสาร</h3>
-              <ul class="quick-links-list">
-                <li>
-                  <a href="assets/docs/Faisorn_Resume_Coordinator_TH.pdf" target="_blank" rel="noopener">
-                    <span>🗂️</span> <span data-i18n="cvCoordTitle">ฉบับผู้ประสานงาน &amp; งานทั่วไป (TH)</span>
-                  </a>
-                </li>
-                <li>
-                  <a href="assets/docs/Faisorn_Resume_Developer_TH.pdf" target="_blank" rel="noopener">
-                    <span>💻</span> <span data-i18n="cvDevThTitle">ฉบับโปรแกรมเมอร์ / นักพัฒนา (TH)</span>
-                  </a>
-                </li>
-                <li>
-                  <a href="assets/docs/Faisorn_CV_Engineer_EN.pdf" target="_blank" rel="noopener">
-                    <span>🌐</span> <span data-i18n="cvDevEnTitle">Software Engineer CV (EN)</span>
-                  </a>
-                </li>
-                <li>
-                  <a href="https://halal-stock-pwa.vercel.app/" target="_blank" rel="noopener">
-                    <span>📈</span> <span>Halal Stock Terminal (Live)</span>
-                  </a>
-                </li>
-                <li>
-                  <a href="https://faisol6.github.io/salah-app/" target="_blank" rel="noopener">
-                    <span>🕌</span> <span data-i18n="qlSalah">Salah App — แอปเวลาละหมาด (Live)</span>
-                  </a>
-                </li>
-                <li>
-                  <a href="https://faisol6.github.io/english-learn-by-myself/" target="_blank" rel="noopener">
-                    <span>📚</span> <span data-i18n="qlNativa">Nativa — แอปฝึกภาษาอังกฤษ (Live)</span>
-                  </a>
-                </li>
-                <li>
-                  <a href="https://github.com/faisol6" target="_blank" rel="noopener">
-                    <span>💻</span> <span>GitHub: github.com/faisol6</span>
-                  </a>
-                </li>
-              </ul>
-            </div>
-          </aside>
-        </div>
+      <div class="stage-right" id="stageRight">
+        <!-- Ticket Card Rendered by app.js -->
+        <article class="ticket-card" id="ticketCard"></article>
       </div>
-    </section>
+    </div>
 
-    <!-- Skills Matrix -->
-    <section class="section section-alt" id="skills">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker" data-i18n="skillKicker">SKILLS &amp; TOOLKIT</span>
-          <h2 class="section-title" data-i18n="skillTitle">ทักษะความสามารถและเครื่องมือที่ใช้</h2>
-        </div>
-
-        <div class="skills-grid" id="skillsGrid">
-          <!-- Rendered by app.js -->
-        </div>
+    <!-- Railway Track & Animated Express Train -->
+    <div class="railway-dock" aria-label="Interactive Express Train">
+      <!-- Milepost Sign on Stop 01 -->
+      <div class="track-sign" id="trackSign">
+        <span class="sign-icon">↕</span>
+        <span data-i18n="signScroll">เลื่อนเมาส์ หรือ กดลูกศร เพื่อออกเดินทาง</span>
       </div>
-    </section>
 
-    <!-- Contact Section -->
-    <section class="section contact-section" id="contact">
-      <div class="container">
-        <div class="contact-box">
-          <div class="contact-info">
-            <span class="section-kicker light" data-i18n="contactKicker">GET IN TOUCH</span>
-            <h2 data-i18n="contactTitle">พร้อมร่วมงานและสนับสนุนองค์กรของคุณ</h2>
-            <p data-i18n="contactDesc">
-              หากต้องการสอบถามข้อมูลเพิ่มเติม นัดสัมภาษณ์ หรือขอดูรายละเอียดผลงานเพิ่มเติม สามารถติดต่อได้โดยตรงทางโทรศัพท์หรืออีเมลด้านล่างครับ
-            </p>
-          </div>
-
-          <div class="contact-actions">
-            <div class="contact-item">
-              <span class="contact-label" data-i18n="contactPhoneLabel">โทรศัพท์</span>
-              <div class="contact-value-row">
-                <a href="tel:0624370537" class="contact-value">062-437-0537</a>
-                <button class="copy-btn" data-copy="062-437-0537" data-i18n="btnCopy">คัดลอก</button>
-              </div>
-            </div>
-
-            <div class="contact-item">
-              <span class="contact-label" data-i18n="contactEmailLabel">อีเมล</span>
-              <div class="contact-value-row">
-                <a href="mailto:faisorn6@gmail.com" class="contact-value">faisorn6@gmail.com</a>
-                <button class="copy-btn" data-copy="faisorn6@gmail.com" data-i18n="btnCopy">คัดลอก</button>
-              </div>
-            </div>
-
-            <div class="contact-item">
-              <span class="contact-label">GitHub</span>
-              <div class="contact-value-row">
-                <a href="https://github.com/faisol6" target="_blank" rel="noopener" class="contact-value">github.com/faisol6</a>
-              </div>
-            </div>
-          </div>
+      <!-- Interactive Express Train -->
+      <button type="button" class="express-train" id="expressTrain" title="Click to sound train chime!">
+        <div class="train-speech" id="trainSpeech">ปู๊น ๆ! ยินดีต้อนรับสู่ขบวนผลงานครับ</div>
+        <div class="steam-puffs" aria-hidden="true">
+          <span class="puff p1"></span>
+          <span class="puff p2"></span>
+          <span class="puff p3"></span>
         </div>
-      </div>
-    </section>
+        <div class="headlight-beam" aria-hidden="true"></div>
+        <svg class="train-svg" viewBox="0 0 340 76" width="340" height="76" aria-hidden="true">
+          <!-- Coach 2 (Media & IT Car) -->
+          <g class="train-car car-2">
+            <rect x="6" y="20" width="96" height="38" rx="8" class="car-body" />
+            <rect x="6" y="46" width="96" height="6" class="car-stripe" />
+            <rect x="16" y="28" width="20" height="12" rx="3" class="car-window" />
+            <rect x="44" y="28" width="20" height="12" rx="3" class="car-window" />
+            <rect x="72" y="28" width="20" height="12" rx="3" class="car-window" />
+            <circle cx="26" cy="61" r="7" class="car-wheel" />
+            <circle cx="82" cy="61" r="7" class="car-wheel" />
+            <circle cx="26" cy="61" r="2.5" class="wheel-hub" />
+            <circle cx="82" cy="61" r="2.5" class="wheel-hub" />
+          </g>
+          <!-- Coupler 1 -->
+          <rect x="102" y="42" width="12" height="5" rx="2" class="car-coupler" />
+          <!-- Coach 1 (Engineering Car) -->
+          <g class="train-car car-1">
+            <rect x="112" y="20" width="98" height="38" rx="8" class="car-body" />
+            <rect x="112" y="46" width="98" height="6" class="car-stripe" />
+            <rect x="122" y="28" width="22" height="12" rx="3" class="car-window" />
+            <rect x="152" y="28" width="22" height="12" rx="3" class="car-window" />
+            <rect x="182" y="28" width="18" height="12" rx="3" class="car-window" />
+            <circle cx="132" cy="61" r="7" class="car-wheel" />
+            <circle cx="190" cy="61" r="7" class="car-wheel" />
+            <circle cx="132" cy="61" r="2.5" class="wheel-hub" />
+            <circle cx="190" cy="61" r="2.5" class="wheel-hub" />
+          </g>
+          <!-- Coupler 2 -->
+          <rect x="210" y="42" width="12" height="5" rx="2" class="car-coupler" />
+          <!-- Lead Locomotive (FH-06) -->
+          <g class="train-car car-lead">
+            <path d="M220,20 L292,20 Q314,20 326,38 L332,50 Q334,58 324,58 L220,58 Z" class="car-body-lead" />
+            <path d="M220,46 L330,46 L332,52 L220,52 Z" class="car-stripe" />
+            <!-- Cockpit Glass -->
+            <path d="M286,25 L306,25 Q316,26 322,38 L286,38 Z" class="car-cockpit" />
+            <rect x="232" y="28" width="20" height="12" rx="3" class="car-window" />
+            <rect x="258" y="28" width="20" height="12" rx="3" class="car-window" />
+            <!-- Headlight -->
+            <circle cx="325" cy="48" r="3.5" class="car-headlight" />
+            <!-- Pantograph / Roof Antenna -->
+            <path d="M242,20 L254,10 L266,20" fill="none" stroke="currentColor" stroke-width="2.5" class="car-roof" />
+            <line x1="246" y1="10" x2="262" y2="10" stroke="currentColor" stroke-width="2.5" class="car-roof" />
+            <!-- Wheels -->
+            <circle cx="240" cy="61" r="7.5" class="car-wheel" />
+            <circle cx="272" cy="61" r="7.5" class="car-wheel" />
+            <circle cx="304" cy="61" r="7.5" class="car-wheel" />
+            <circle cx="240" cy="61" r="2.6" class="wheel-hub" />
+            <circle cx="272" cy="61" r="2.6" class="wheel-hub" />
+            <circle cx="304" cy="61" r="2.6" class="wheel-hub" />
+          </g>
+        </svg>
+      </button>
+
+      <!-- Track & Sleepers -->
+      <div class="rail-line"></div>
+      <div class="rail-sleepers" id="railSleepers"></div>
+    </div>
+
+    <!-- Mobile Bottom Quick Nav -->
+    <div class="mobile-dock" id="mobileDock">
+      <button type="button" class="mob-nav-btn" id="mobPrevBtn">← <span data-i18n="mobPrev">ก่อนหน้า</span></button>
+      <span class="mob-step-pill" id="mobStepPill">01 / 14</span>
+      <button type="button" class="mob-nav-btn primary" id="mobNextBtn"><span data-i18n="mobNext">สถานีถัดไป</span> →</button>
+    </div>
   </main>
 
-  <footer class="footer">
-    <div class="container footer-inner">
-      <p>© 2026 <strong data-i18n="footerName">ฟัยศรน์ เฮะดือเระ (Faisorn Hehduereh)</strong> · Hosted on GitHub Pages</p>
-      <a href="#top" class="back-top" data-i18n="backToTop">กลับขึ้นด้านบน ↑</a>
-    </div>
-  </footer>
-
-  <!-- Lightbox Modal -->
-  <div class="modal-backdrop" id="lightboxModal" aria-hidden="true" role="dialog" aria-modal="true">
-    <div class="modal-dialog">
-      <div class="modal-header">
+  <!-- OVERVIEW MODE (Full Scannable Grid for HR / Quick Reading) -->
+  <section class="overview-drawer" id="overviewDrawer" aria-hidden="true">
+    <div class="overview-container">
+      <div class="overview-top">
         <div>
-          <span class="modal-badge" id="modalBadge"></span>
+          <span class="overview-kicker">ALL STATIONS · OVERVIEW</span>
+          <h2 data-i18n="ovHeading">ภาพรวมผลงาน ประสบการณ์ และเอกสารทั้งหมด</h2>
+        </div>
+        <button type="button" class="ctrl-btn play-btn" id="closeOverviewBtn">
+          <span>🚂</span>
+          <span data-i18n="ovBackToTrain">กลับสู่โหมดรถไฟ</span>
+        </button>
+      </div>
+      <div class="overview-grid" id="overviewGrid"></div>
+    </div>
+  </section>
+
+  <!-- RICH DETAIL & GALLERY MODAL -->
+  <div class="modal-backdrop" id="detailModal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <span class="modal-kicker" id="modalKicker"></span>
           <h3 class="modal-title" id="modalTitle"></h3>
         </div>
-        <button class="modal-close" id="modalClose" aria-label="Close">&times;</button>
+        <button type="button" class="modal-close" id="modalClose" aria-label="Close">&times;</button>
       </div>
 
-      <div class="modal-viewer">
-        <button class="viewer-nav prev" id="viewerPrev" aria-label="Previous image">&#10094;</button>
-        <div class="viewer-stage">
-          <img id="modalMainImg" src="" alt="" />
-        </div>
-        <button class="viewer-nav next" id="viewerNext" aria-label="Next image">&#10095;</button>
+      <div class="modal-media-wrap" id="modalMediaWrap">
+        <button type="button" class="gallery-arrow prev" id="galleryPrev" aria-label="Previous">&#10094;</button>
+        <div class="modal-stage" id="modalStage"></div>
+        <button type="button" class="gallery-arrow next" id="galleryNext" aria-label="Next">&#10095;</button>
       </div>
 
-      <div class="modal-caption-row">
-        <p id="modalCaption" class="modal-caption"></p>
-        <span id="modalCounter" class="modal-counter"></span>
+      <div class="modal-caption-bar" id="modalCaptionBar">
+        <p id="modalCaption"></p>
+        <span id="modalCounter"></span>
       </div>
 
       <div class="modal-thumbs" id="modalThumbs"></div>
 
-      <div class="modal-body">
-        <p id="modalDesc" class="modal-desc"></p>
-        <div class="modal-tags" id="modalTags"></div>
-        <div class="modal-links" id="modalLinks"></div>
-      </div>
+      <div class="modal-content-body" id="modalBody"></div>
     </div>
   </div>
 
