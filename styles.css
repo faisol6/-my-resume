@@ -1104,6 +1104,26 @@ body[data-zone="night"] .cloud {
   margin-bottom: 14px;
 }
 
+.card-section-label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #132a24;
+  letter-spacing: 0.02em;
+  margin: 0 0 8px;
+  padding-bottom: 4px;
+  border-bottom: 1.5px dashed rgba(19, 42, 36, 0.18);
+}
+
+.card-section-label small {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  color: var(--accent);
+  text-transform: uppercase;
+}
+
 .contact-line {
   display: flex;
   align-items: center;
@@ -1159,19 +1179,19 @@ body[data-zone="night"] .cloud {
 }
 
 /* ==========================================================
-   RAILWAY DOCK & ANIMATED EXPRESS TRAIN
+   KINGDOM ROAD, GALLOPING KNIGHT & BOSS DRAGON
    ========================================================== */
 .railway-dock {
   position: relative;
   z-index: 15;
-  height: 92px;
+  height: 118px;
   width: 100%;
   flex-shrink: 0;
 }
 
 .track-sign {
   position: absolute;
-  bottom: 24px;
+  bottom: 28px;
   left: 50%;
   transform: translateX(-50%);
   background: #fffdf9;
@@ -1195,8 +1215,8 @@ body[data-zone="night"] .cloud {
   top: 100%;
   left: 50%;
   transform: translateX(-50%);
-  width: 5px;
-  height: 14px;
+  width: 6px;
+  height: 18px;
   background: #8c5a3c;
   border: 1.5px solid #132a24;
 }
@@ -1207,92 +1227,149 @@ body[data-zone="night"] .cloud {
   transform: translate(-50%, 10px);
 }
 
-.express-train {
+/* Knight on Horseback */
+.knight-rider {
   position: absolute;
-  bottom: 18px;
+  bottom: 16px;
   left: 6%;
   background: none;
   border: none;
   padding: 0;
   cursor: pointer;
   transition: left 0.85s cubic-bezier(0.22, 1, 0.36, 1);
-  z-index: 4;
+  z-index: 5;
 }
 
-.train-svg {
+.knight-svg {
   display: block;
-  filter: drop-shadow(0 6px 8px rgba(0, 0, 0, 0.22));
-  animation: trainBob 0.55s ease-in-out infinite alternate;
+  filter: drop-shadow(0 6px 8px rgba(0, 0, 0, 0.25));
+  animation: horseGallopBody 0.56s ease-in-out infinite alternate;
 }
 
-.express-train.boosting .train-svg {
-  animation: trainBoost 0.22s ease-in-out infinite alternate;
+.knight-rider.charging .knight-svg {
+  animation: knightChargeJump 0.42s ease-out;
 }
 
-@keyframes trainBob {
-  from { transform: translateY(0px); }
-  to { transform: translateY(-2.5px); }
+@keyframes horseGallopBody {
+  0% { transform: translateY(0px) rotate(-1.2deg); }
+  100% { transform: translateY(-5px) rotate(1.4deg); }
 }
 
-@keyframes trainBoost {
-  from { transform: translateY(0px) skewX(-2deg); }
-  to { transform: translateY(-4px) skewX(-3deg); }
+@keyframes knightChargeJump {
+  0% { transform: translateY(0px) rotate(0deg); }
+  40% { transform: translateY(-22px) rotate(-6deg) scale(1.05); }
+  100% { transform: translateY(0px) rotate(0deg); }
 }
 
-.car-body { fill: var(--train-body); stroke: #132a24; stroke-width: 2.2; }
-.car-body-lead { fill: var(--train-lead); stroke: #132a24; stroke-width: 2.2; transition: fill 0.6s; }
-.car-stripe { fill: var(--train-stripe); transition: fill 0.6s; }
-.car-window { fill: var(--train-window); stroke: #132a24; stroke-width: 1.6; transition: fill 0.6s; }
-.car-cockpit { fill: #38bdf8; stroke: #132a24; stroke-width: 1.6; }
-.car-wheel { fill: #1f2937; stroke: #0f172a; stroke-width: 1.8; }
-.wheel-hub { fill: #e2e8f0; }
-.car-coupler { fill: #132a24; }
-.car-headlight { fill: var(--train-headlight); }
-.car-roof { color: #132a24; }
+.horse-body { fill: #fffdf9; stroke: #132a24; stroke-width: 2.2; }
+.horse-mane { fill: #5c3a21; stroke: #132a24; stroke-width: 1.8; }
+.horse-saddle { fill: var(--accent); stroke: #132a24; stroke-width: 2; transition: fill 0.6s; }
+.knight-armor { fill: #334155; stroke: #132a24; stroke-width: 2; }
+.knight-helm { fill: #cbd5e1; stroke: #132a24; stroke-width: 2; }
+.knight-plume { fill: var(--accent); stroke: #132a24; stroke-width: 1.8; transition: fill 0.6s; }
+.knight-shield { fill: var(--accent); stroke: #132a24; stroke-width: 2; transition: fill 0.6s; }
 
-.headlight-beam {
+.knight-cape {
+  fill: var(--accent);
+  stroke: #132a24;
+  stroke-width: 2;
+  transform-origin: 68px 50px;
+  animation: capeFlutter 0.48s ease-in-out infinite alternate;
+  transition: fill 0.6s;
+}
+
+@keyframes capeFlutter {
+  from { transform: rotate(-4deg) scaleX(0.95); }
+  to { transform: rotate(6deg) scaleX(1.06); }
+}
+
+.horse-leg { transform-origin: 84px 86px; }
+.leg-front-near { transform-origin: 112px 84px; animation: frontStride 0.56s ease-in-out infinite alternate; }
+.leg-front-far { transform-origin: 108px 84px; animation: frontStride 0.56s ease-in-out infinite alternate-reverse; }
+.leg-back-near { transform-origin: 58px 86px; animation: backStride 0.56s ease-in-out infinite alternate-reverse; }
+.leg-back-far { transform-origin: 52px 86px; animation: backStride 0.56s ease-in-out infinite alternate; }
+
+@keyframes frontStride {
+  from { transform: rotate(-16deg); }
+  to { transform: rotate(14deg); }
+}
+
+@keyframes backStride {
+  from { transform: rotate(15deg); }
+  to { transform: rotate(-14deg); }
+}
+
+.knight-sword-arm {
+  transform-origin: 88px 42px;
+  transition: transform 0.25s ease;
+}
+
+.knight-rider.charging .knight-sword-arm {
+  animation: swordSlash 0.42s ease-out;
+}
+
+@keyframes swordSlash {
+  0% { transform: rotate(0deg); }
+  35% { transform: rotate(-28deg); }
+  75% { transform: rotate(36deg); }
+  100% { transform: rotate(0deg); }
+}
+
+.sword-flash {
   position: absolute;
-  right: -135px;
-  bottom: 14px;
-  width: 150px;
-  height: 46px;
-  background: linear-gradient(90deg, rgba(253, 224, 71, 0.65), transparent);
-  clip-path: polygon(0 40%, 100% 0, 100% 100%, 0 60%);
-  opacity: var(--beam-opacity);
-  pointer-events: none;
-  transition: opacity 0.6s;
-}
-
-.steam-puffs {
-  position: absolute;
-  left: 222px;
-  top: -8px;
-  pointer-events: none;
-}
-
-.puff {
-  position: absolute;
-  width: 12px;
-  height: 12px;
+  right: -24px;
+  top: 2px;
+  width: 68px;
+  height: 68px;
   border-radius: 50%;
-  background: rgba(255, 255, 255, 0.72);
-  animation: puffRise 1.6s ease-out infinite;
+  border-right: 5px solid #fde047;
+  border-top: 4px solid #fff;
+  opacity: 0;
+  transform: rotate(-20deg) scale(0.6);
+  pointer-events: none;
 }
 
-.p2 { animation-delay: 0.5s; left: -12px; }
-.p3 { animation-delay: 1s; left: -24px; }
-
-@keyframes puffRise {
-  0% { transform: translate(0, 0) scale(0.5); opacity: 0.8; }
-  100% { transform: translate(-42px, -28px) scale(1.7); opacity: 0; }
+.knight-rider.charging .sword-flash {
+  animation: slashArc 0.4s ease-out;
 }
 
-.train-speech {
+@keyframes slashArc {
+  0% { opacity: 0; transform: rotate(-45deg) scale(0.5); }
+  45% { opacity: 1; transform: rotate(15deg) scale(1.15); }
+  100% { opacity: 0; transform: rotate(55deg) scale(1.25); }
+}
+
+.hoof-dust {
   position: absolute;
-  bottom: 84px;
-  left: 160px;
+  left: 16px;
+  bottom: 6px;
+  pointer-events: none;
+}
+
+.dust {
+  position: absolute;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: rgba(255, 248, 232, 0.72);
+  animation: dustTrail 0.9s ease-out infinite;
+}
+
+.d2 { animation-delay: 0.3s; left: -10px; }
+.d3 { animation-delay: 0.6s; left: -20px; }
+
+@keyframes dustTrail {
+  0% { transform: translate(0, 0) scale(0.55); opacity: 0.85; }
+  100% { transform: translate(-38px, -16px) scale(1.55); opacity: 0; }
+}
+
+.knight-speech {
+  position: absolute;
+  bottom: 126px;
+  left: -26px;
   background: #132a24;
   color: #fff;
+  border: 1.5px solid #fff;
   padding: 6px 12px;
   border-radius: 10px;
   font-size: 12px;
@@ -1304,17 +1381,111 @@ body[data-zone="night"] .cloud {
   transition: all 0.25s ease;
 }
 
-.express-train.honking .train-speech {
+.knight-rider.talking .knight-speech {
   opacity: 1;
   transform: translateY(0);
 }
 
+/* Final Boss Dragon */
+.boss-dragon {
+  position: absolute;
+  bottom: 14px;
+  right: 5%;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  z-index: 4;
+  opacity: 0;
+  transform: translateX(80px) scale(0.85);
+  pointer-events: none;
+  transition: all 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+body[data-zone="night"] .boss-dragon {
+  opacity: 1;
+  transform: translateX(0) scale(1);
+  pointer-events: auto;
+}
+
+.dragon-svg {
+  display: block;
+  filter: drop-shadow(0 8px 18px rgba(220, 38, 38, 0.35));
+  animation: dragonHover 1.6s ease-in-out infinite alternate;
+}
+
+@keyframes dragonHover {
+  from { transform: translateY(0px); }
+  to { transform: translateY(-7px); }
+}
+
+.dragon-body { fill: #dc2626; stroke: #132a24; stroke-width: 2.2; }
+.dragon-wing-far { fill: #991b1b; stroke: #132a24; stroke-width: 2; transform-origin: 112px 72px; animation: wingFlap 0.9s ease-in-out infinite alternate-reverse; }
+.dragon-wing-near { fill: #ef4444; stroke: #132a24; stroke-width: 2.2; transform-origin: 106px 82px; animation: wingFlap 0.9s ease-in-out infinite alternate; }
+
+@keyframes wingFlap {
+  from { transform: rotate(-10deg) scaleY(0.92); }
+  to { transform: rotate(12deg) scaleY(1.06); }
+}
+
+.dragon-fire {
+  position: absolute;
+  left: -76px;
+  top: 48px;
+  width: 92px;
+  height: 36px;
+  background: linear-gradient(270deg, #fde047 0%, #f97316 55%, rgba(239, 68, 68, 0) 100%);
+  clip-path: polygon(100% 35%, 0 5%, 14% 50%, 0 95%, 100% 65%);
+  animation: firePulse 0.75s ease-in-out infinite alternate;
+  pointer-events: none;
+}
+
+@keyframes firePulse {
+  from { opacity: 0.45; transform: scaleX(0.75); }
+  to { opacity: 0.95; transform: scaleX(1.08); }
+}
+
+.dragon-speech {
+  position: absolute;
+  bottom: 146px;
+  right: 8px;
+  background: #7f1d1d;
+  color: #fef08a;
+  border: 1.5px solid #fde047;
+  padding: 5px 11px;
+  border-radius: 10px;
+  font-size: 11.5px;
+  font-weight: 700;
+  white-space: nowrap;
+  transition: all 0.25s ease;
+}
+
+.boss-dragon.slain .dragon-fire {
+  display: none;
+}
+
+.boss-dragon.slain .dragon-svg {
+  filter: drop-shadow(0 0 18px rgba(52, 211, 153, 0.55));
+  opacity: 0.85;
+  transform: scale(0.92) rotate(6deg);
+}
+
+.boss-dragon.slain .dragon-body { fill: #10b981; }
+.boss-dragon.slain .dragon-wing-near { fill: #34d399; }
+.boss-dragon.slain .dragon-wing-far { fill: #059669; }
+.boss-dragon.slain .dragon-speech {
+  background: #064e3b;
+  color: #a7f3d0;
+  border-color: #34d399;
+}
+
+/* Cobblestone Ground Road */
 .rail-line {
   position: absolute;
   left: 0;
   right: 0;
-  bottom: 18px;
-  height: 6px;
+  bottom: 20px;
+  height: 5px;
   background: var(--rail-color);
   transition: background 0.6s;
 }
@@ -1324,13 +1495,10 @@ body[data-zone="night"] .cloud {
   left: 0;
   right: 0;
   bottom: 0;
-  height: 18px;
+  height: 20px;
   background: var(--ground-color);
-  background-image: repeating-linear-gradient(
-    90deg,
-    rgba(255, 255, 255, 0.16) 0 12px,
-    transparent 12px 34px
-  );
+  background-image:
+    repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.14) 0 18px, transparent 18px 24px, rgba(0, 0, 0, 0.14) 24px 36px, transparent 36px 42px);
   transition: background-color 0.6s, background-position 0.85s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
@@ -1698,8 +1866,10 @@ body[data-zone="night"] .cloud {
   .seg-dot { width: 8px; height: 6px; }
   .seg-dot.active { width: 16px; }
   .journey-stage { padding-top: 86px; padding-bottom: 54px; }
-  .railway-dock { height: 64px; }
-  .express-train { transform: scale(0.62); transform-origin: bottom left; bottom: 16px; }
+  .railway-dock { height: 76px; }
+  .knight-rider { transform: scale(0.55); transform-origin: bottom left; bottom: 16px; }
+  .boss-dragon { transform: scale(0.48); transform-origin: bottom right; bottom: 14px; }
+  body[data-zone="night"] .boss-dragon { transform: translateX(0) scale(0.48); }
   .track-sign { display: none; }
   .profile-ticket-grid { grid-template-columns: 96px 1fr; gap: 12px; }
   .profile-avatar-frame { width: 96px; height: 112px; }

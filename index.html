@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>FAISORN // EXPRESS — Interactive Portfolio</title>
-  <meta name="description" content="แฟ้มสะสมผลงานแบบ Interactive ของ นายฟัยศรน์ เฮะดือเระ (Faisorn Hehduereh) — นักพัฒนาเว็บและแอปพลิเคชัน 6+ ปี (SCB, AIS, 7-Eleven) พร้อมทักษะงานไอที เครือข่าย ผลิตสื่อ และประสานงานกิจกรรม" />
-  <meta property="og:title" content="FAISORN // EXPRESS — Interactive Portfolio" />
+  <title>FAISORN // QUEST — Knight’s Interactive Portfolio</title>
+  <meta name="description" content="แฟ้มสะสมผลงานแบบ Interactive อัศวินขี่ม้าผจญภัยของ นายฟัยศรน์ เฮะดือเระ (Faisorn Hehduereh) — นักพัฒนาเว็บและแอปพลิเคชัน 6+ ปี พร้อมทักษะงานไอที เครือข่าย ผลิตสื่อ และประสานงานกิจกรรม" />
+  <meta property="og:title" content="FAISORN // QUEST — Interactive Portfolio" />
   <meta property="og:description" content="Web & Mobile Developer (6+ ปี) · IT Operations, Media Production & Event Coordinator" />
   <meta property="og:type" content="website" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -17,22 +17,17 @@
   <!-- Top Control Deck / Station HUD -->
   <header class="hud-header" id="hudHeader">
     <div class="hud-inner">
-      <button type="button" class="hud-brand" id="brandReset" title="Back to Station 01">
+      <button type="button" class="hud-brand" id="brandReset" title="Back to Quest 01">
         <span class="brand-badge">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <rect x="4" y="4" width="16" height="13" rx="3" />
-            <path d="M4 11h16" />
-            <path d="M12 4v7" />
-            <circle cx="8" cy="14.5" r="1" fill="currentColor" />
-            <circle cx="16" cy="14.5" r="1" fill="currentColor" />
-            <path d="M8 17l-2 4" />
-            <path d="M16 17l2 4" />
-            <path d="M6.5 20h11" />
+            <path d="M12 2L4 5v6c0 5.25 3.4 9.74 8 11 4.6-1.26 8-5.75 8-11V5l-8-3z"/>
+            <path d="M12 7v8"/>
+            <path d="M9 11h6"/>
           </svg>
         </span>
         <span class="brand-copy">
-          <strong>FAISORN<span class="brand-slash">//</span>EXP</strong>
-          <small data-i18n="brandSub">PORTFOLIO EXPRESS · LINE 06</small>
+          <strong>FAISORN<span class="brand-slash">//</span>QUEST</strong>
+          <small data-i18n="brandSub">KNIGHT'S JOURNEY · LVL 06</small>
         </span>
       </button>
 
@@ -96,7 +91,7 @@
     <div class="route-strip">
       <div class="route-pill">
         <span class="route-dot"></span>
-        <span id="zoneLabel">ZONE 01 · DAWN — สถานีต้นทาง ยะลา–ปัตตานี</span>
+        <span id="zoneLabel">REALM 01 · DAWN — อาณาจักรเริ่มต้น ยะลา–ปัตตานี</span>
       </div>
       <div class="route-progress-wrap">
         <span class="stop-counter" id="stopCounter">01 / 14</span>
@@ -136,20 +131,25 @@
             <rect x="98" y="28" width="12" height="50" rx="2" />
             <path d="M96,28 L104,15 L112,28 Z" />
           </g>
-          <!-- City Skyline Towers -->
-          <g class="landmark-far" transform="translate(1060,96)">
-            <rect x="0" y="50" width="48" height="190" rx="3" />
-            <rect x="58" y="20" width="62" height="220" rx="3" />
-            <rect x="130" y="65" width="44" height="175" rx="3" />
-            <rect x="184" y="34" width="54" height="206" rx="3" />
-            <rect x="248" y="75" width="40" height="165" rx="3" />
+          <!-- Castle Battlements in Distance -->
+          <g class="landmark-far" transform="translate(1060,86)">
+            <rect x="0" y="50" width="46" height="190" />
+            <rect x="0" y="38" width="12" height="14" />
+            <rect x="17" y="38" width="12" height="14" />
+            <rect x="34" y="38" width="12" height="14" />
+            <rect x="52" y="24" width="66" height="216" />
+            <polygon points="52,24 85,-6 118,24" />
+            <rect x="124" y="54" width="46" height="186" />
+            <rect x="124" y="42" width="12" height="14" />
+            <rect x="141" y="42" width="12" height="14" />
+            <rect x="158" y="42" width="12" height="14" />
+            <rect x="176" y="72" width="60" height="168" />
           </g>
-          <!-- Signal Tower & Observatory -->
-          <g class="landmark-far" transform="translate(2260,82)">
-            <polygon points="48,18 62,18 76,220 34,220" />
-            <circle cx="55" cy="14" r="7" />
-            <path d="M32,14 Q55,-8 78,14" fill="none" stroke="currentColor" stroke-width="3" opacity="0.55" />
-            <path d="M20,14 Q55,-20 90,14" fill="none" stroke="currentColor" stroke-width="2.5" opacity="0.35" />
+          <!-- Dragon Peak Fortress -->
+          <g class="landmark-far" transform="translate(2220,76)">
+            <polygon points="0,240 65,65 115,140 165,30 230,240" />
+            <rect x="154" y="18" width="22" height="36" />
+            <polygon points="150,18 165,0 180,18" />
           </g>
         </svg>
       </div>
@@ -198,77 +198,124 @@
       </div>
     </div>
 
-    <!-- Railway Track & Animated Express Train -->
-    <div class="railway-dock" aria-label="Interactive Express Train">
-      <!-- Milepost Sign on Stop 01 -->
+    <!-- Kingdom Road, Galloping Knight & Final Boss Dragon -->
+    <div class="railway-dock" aria-label="Interactive Knight & Dragon Stage">
+      <!-- Wooden Quest Signpost on Stop 01 -->
       <div class="track-sign" id="trackSign">
-        <span class="sign-icon">↕</span>
-        <span data-i18n="signScroll">เลื่อนเมาส์ หรือ กดลูกศร เพื่อออกเดินทาง</span>
+        <span class="sign-icon">⚔️</span>
+        <span data-i18n="signScroll">เลื่อนเมาส์ หรือ กดลูกศร เพื่อควบม้าออกผจญภัย</span>
       </div>
 
-      <!-- Interactive Express Train -->
-      <button type="button" class="express-train" id="expressTrain" title="Click to sound train chime!">
-        <div class="train-speech" id="trainSpeech">ปู๊น ๆ! ยินดีต้อนรับสู่ขบวนผลงานครับ</div>
-        <div class="steam-puffs" aria-hidden="true">
-          <span class="puff p1"></span>
-          <span class="puff p2"></span>
-          <span class="puff p3"></span>
+      <!-- Galloping Knight on Horseback -->
+      <button type="button" class="knight-rider" id="knightRider" title="Click to charge & swing sword!">
+        <div class="knight-speech" id="knightSpeech">ฮี้! ออกเดินทางสู่ปราสาทมังกร! ⚔️</div>
+        <div class="hoof-dust" aria-hidden="true">
+          <span class="dust d1"></span>
+          <span class="dust d2"></span>
+          <span class="dust d3"></span>
         </div>
-        <div class="headlight-beam" aria-hidden="true"></div>
-        <svg class="train-svg" viewBox="0 0 340 76" width="340" height="76" aria-hidden="true">
-          <!-- Coach 2 (Media & IT Car) -->
-          <g class="train-car car-2">
-            <rect x="6" y="20" width="96" height="38" rx="8" class="car-body" />
-            <rect x="6" y="46" width="96" height="6" class="car-stripe" />
-            <rect x="16" y="28" width="20" height="12" rx="3" class="car-window" />
-            <rect x="44" y="28" width="20" height="12" rx="3" class="car-window" />
-            <rect x="72" y="28" width="20" height="12" rx="3" class="car-window" />
-            <circle cx="26" cy="61" r="7" class="car-wheel" />
-            <circle cx="82" cy="61" r="7" class="car-wheel" />
-            <circle cx="26" cy="61" r="2.5" class="wheel-hub" />
-            <circle cx="82" cy="61" r="2.5" class="wheel-hub" />
+        <div class="sword-flash" aria-hidden="true"></div>
+        <svg class="knight-svg" viewBox="0 0 180 128" width="180" height="128" aria-hidden="true">
+          <!-- Flowing Cape -->
+          <path class="knight-cape" d="M68,46 Q34,42 14,56 Q34,64 62,62 Z" />
+
+          <!-- Horse Tail -->
+          <path class="horse-mane" d="M40,68 Q16,66 10,84 Q24,86 38,77 Z" />
+
+          <!-- Far Legs (Animated Gallop) -->
+          <g class="horse-leg leg-back-far">
+            <path d="M52,86 L40,108 L34,116" fill="none" stroke="#b9c6c1" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+            <circle cx="34" cy="117" r="4" fill="#132a24" />
           </g>
-          <!-- Coupler 1 -->
-          <rect x="102" y="42" width="12" height="5" rx="2" class="car-coupler" />
-          <!-- Coach 1 (Engineering Car) -->
-          <g class="train-car car-1">
-            <rect x="112" y="20" width="98" height="38" rx="8" class="car-body" />
-            <rect x="112" y="46" width="98" height="6" class="car-stripe" />
-            <rect x="122" y="28" width="22" height="12" rx="3" class="car-window" />
-            <rect x="152" y="28" width="22" height="12" rx="3" class="car-window" />
-            <rect x="182" y="28" width="18" height="12" rx="3" class="car-window" />
-            <circle cx="132" cy="61" r="7" class="car-wheel" />
-            <circle cx="190" cy="61" r="7" class="car-wheel" />
-            <circle cx="132" cy="61" r="2.5" class="wheel-hub" />
-            <circle cx="190" cy="61" r="2.5" class="wheel-hub" />
+          <g class="horse-leg leg-front-far">
+            <path d="M108,84 L122,104 L132,112" fill="none" stroke="#b9c6c1" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+            <circle cx="133" cy="113" r="4" fill="#132a24" />
           </g>
-          <!-- Coupler 2 -->
-          <rect x="210" y="42" width="12" height="5" rx="2" class="car-coupler" />
-          <!-- Lead Locomotive (FH-06) -->
-          <g class="train-car car-lead">
-            <path d="M220,20 L292,20 Q314,20 326,38 L332,50 Q334,58 324,58 L220,58 Z" class="car-body-lead" />
-            <path d="M220,46 L330,46 L332,52 L220,52 Z" class="car-stripe" />
-            <!-- Cockpit Glass -->
-            <path d="M286,25 L306,25 Q316,26 322,38 L286,38 Z" class="car-cockpit" />
-            <rect x="232" y="28" width="20" height="12" rx="3" class="car-window" />
-            <rect x="258" y="28" width="20" height="12" rx="3" class="car-window" />
-            <!-- Headlight -->
-            <circle cx="325" cy="48" r="3.5" class="car-headlight" />
-            <!-- Pantograph / Roof Antenna -->
-            <path d="M242,20 L254,10 L266,20" fill="none" stroke="currentColor" stroke-width="2.5" class="car-roof" />
-            <line x1="246" y1="10" x2="262" y2="10" stroke="currentColor" stroke-width="2.5" class="car-roof" />
-            <!-- Wheels -->
-            <circle cx="240" cy="61" r="7.5" class="car-wheel" />
-            <circle cx="272" cy="61" r="7.5" class="car-wheel" />
-            <circle cx="304" cy="61" r="7.5" class="car-wheel" />
-            <circle cx="240" cy="61" r="2.6" class="wheel-hub" />
-            <circle cx="272" cy="61" r="2.6" class="wheel-hub" />
-            <circle cx="304" cy="61" r="2.6" class="wheel-hub" />
+
+          <!-- Horse Body -->
+          <path class="horse-body" d="M42,72 Q42,58 64,58 L104,58 Q120,58 124,72 L120,86 Q116,92 102,92 L58,92 Q42,92 42,72 Z" />
+          <!-- Horse Armor Saddlecloth -->
+          <path class="horse-saddle" d="M60,58 L98,58 L94,82 L64,82 Z" />
+          <path d="M64,76 L94,76" stroke="#fde047" stroke-width="3" />
+
+          <!-- Horse Neck & Head -->
+          <path class="horse-body" d="M106,64 L124,36 Q130,28 142,34 L154,48 Q156,54 148,57 L134,54 L122,78 Z" />
+          <!-- Horse Mane -->
+          <path class="horse-mane" d="M106,60 Q112,42 124,33 Q120,46 116,60 Z" />
+          <!-- Horse Ear & Eye & Bridle -->
+          <polygon points="126,33 131,21 137,32" class="horse-body" />
+          <circle cx="137" cy="41" r="2.2" fill="#132a24" />
+          <path d="M148,51 L126,56 L92,58" fill="none" stroke="#854d0e" stroke-width="2.2" />
+
+          <!-- Near Legs (Animated Gallop) -->
+          <g class="horse-leg leg-back-near">
+            <path d="M58,86 L50,108 L46,118" fill="none" stroke="#fffdf9" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M58,86 L50,108 L46,118" fill="none" stroke="#132a24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.25" />
+            <circle cx="46" cy="119" r="4.2" fill="#132a24" />
           </g>
+          <g class="horse-leg leg-front-near">
+            <path d="M112,84 L128,100 L140,108" fill="none" stroke="#fffdf9" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+            <circle cx="141" cy="109" r="4.2" fill="#132a24" />
+          </g>
+
+          <!-- Knight Torso & Armor -->
+          <rect x="70" y="34" width="22" height="28" rx="6" class="knight-armor" />
+          <!-- Knight Leg in Stirrup -->
+          <path d="M80,60 L82,78 L88,80" fill="none" stroke="#1e293b" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" />
+
+          <!-- Knight Helmet & Visor -->
+          <rect x="72" y="16" width="20" height="20" rx="7" class="knight-helm" />
+          <rect x="82" y="23" width="11" height="4" rx="1.5" fill="#132a24" />
+          <!-- Helmet Plume -->
+          <path class="knight-plume" d="M76,17 Q60,4 48,14 Q62,16 74,20 Z" />
+
+          <!-- Raised Sword Arm (Swings on Charge) -->
+          <g class="knight-sword-arm">
+            <path d="M88,42 L106,36" stroke="#334155" stroke-width="6" stroke-linecap="round" />
+            <!-- Sword Blade -->
+            <line x1="106" y1="36" x2="146" y2="8" stroke="#f8fafc" stroke-width="4.5" stroke-linecap="round" />
+            <line x1="106" y1="36" x2="146" y2="8" stroke="#132a24" stroke-width="1.2" stroke-linecap="round" />
+            <!-- Crossguard & Pommel -->
+            <line x1="102" y1="28" x2="114" y2="41" stroke="#f59e0b" stroke-width="4" stroke-linecap="round" />
+          </g>
+
+          <!-- Shield with FH Crest -->
+          <path class="knight-shield" d="M74,44 L94,44 L94,58 Q84,68 74,58 Z" />
+          <path d="M84,46 L84,61 M78,52 L90,52" stroke="#fde047" stroke-width="2.2" />
         </svg>
       </button>
 
-      <!-- Track & Sleepers -->
+      <!-- Final Boss Dragon (Appears in Realm 05: Dragon's Lair!) -->
+      <button type="button" class="boss-dragon" id="bossDragon" title="Click to slay / tame the Dragon!">
+        <div class="dragon-speech" id="dragonSpeech">🔥 ROAR! คลิกเพื่อปราบมังกร!</div>
+        <div class="dragon-fire" aria-hidden="true"></div>
+        <svg class="dragon-svg" viewBox="0 0 210 150" width="210" height="150" aria-hidden="true">
+          <!-- Far Wing -->
+          <path class="dragon-wing-far" d="M112,62 Q145,10 192,26 Q170,50 184,74 Q148,68 122,78 Z" />
+          <!-- Tail with Flame Tip -->
+          <path class="dragon-body" d="M148,108 Q186,118 198,92 Q188,128 144,122 Z" />
+          <polygon points="194,95 206,82 203,99" fill="#f97316" />
+          <!-- Dragon Body -->
+          <path class="dragon-body" d="M74,84 Q96,62 132,76 Q158,88 152,114 Q142,130 104,128 Q72,126 74,84 Z" />
+          <!-- Belly Scales -->
+          <path d="M82,98 Q106,104 128,122 Q98,128 80,114 Z" fill="#fbbf24" opacity="0.88" />
+          <!-- Legs -->
+          <path d="M90,122 L84,140 L74,142 M134,122 L138,140 L128,142" fill="none" stroke="#132a24" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M90,122 L84,140 L74,142 M134,122 L138,140 L128,142" fill="none" stroke="#dc2626" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+          <!-- Neck & Fierce Head (Facing Left toward Knight) -->
+          <path class="dragon-body" d="M84,88 Q68,64 56,52 L22,56 Q16,64 26,70 L46,70 L32,78 Q46,84 62,76 L72,96 Z" />
+          <!-- Horns -->
+          <path d="M54,52 L68,32 L62,54 Z" fill="#fde047" stroke="#132a24" stroke-width="1.6" />
+          <path d="M44,54 L52,38 L52,55 Z" fill="#fde047" stroke="#132a24" stroke-width="1.6" />
+          <!-- Glowing Eye -->
+          <circle cx="42" cy="60" r="3.2" fill="#fde047" />
+          <circle cx="41" cy="60" r="1.4" fill="#132a24" />
+          <!-- Near Flapping Wing -->
+          <path class="dragon-wing-near" d="M104,76 Q136,22 184,42 Q158,64 168,90 Q134,82 110,92 Z" />
+        </svg>
+      </button>
+
+      <!-- Medieval Kingdom Road & Cobblestones -->
       <div class="rail-line"></div>
       <div class="rail-sleepers" id="railSleepers"></div>
     </div>
@@ -290,8 +337,8 @@
           <h2 data-i18n="ovHeading">ภาพรวมผลงาน ประสบการณ์ และเอกสารทั้งหมด</h2>
         </div>
         <button type="button" class="ctrl-btn play-btn" id="closeOverviewBtn">
-          <span>🚂</span>
-          <span data-i18n="ovBackToTrain">กลับสู่โหมดรถไฟ</span>
+          <span>⚔️</span>
+          <span data-i18n="ovBackToTrain">กลับสู่โหมดอัศวิน</span>
         </button>
       </div>
       <div class="overview-grid" id="overviewGrid"></div>

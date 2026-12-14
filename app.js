@@ -5,21 +5,21 @@
 
 const UI_TEXT = {
   th: {
-    brandSub: 'PORTFOLIO EXPRESS · LINE 06',
+    brandSub: "KNIGHT'S JOURNEY · LVL 06",
     tabIntro: 'แนะนำตัว',
     tabLive: 'แอปออนไลน์',
     tabProjects: 'ผลงานระบบ',
     tabExp: 'กิจกรรม & งาน',
-    tabContact: 'ติดต่อ',
-    btnPlay: 'เล่นอัตโนมัติ',
+    tabContact: 'ปราบมังกร',
+    btnPlay: 'ผจญภัยอัตโนมัติ',
     btnPause: 'หยุดชั่วคราว',
     btnOverview: 'ดูทั้งหมด',
     hintScroll: 'เลื่อน / ปุ่มลูกศร',
-    signScroll: 'เลื่อนเมาส์ หรือ กดลูกศร เพื่อออกเดินทาง',
+    signScroll: 'เลื่อนเมาส์ หรือ กดลูกศร เพื่อควบม้าออกผจญภัย',
     mobPrev: 'ก่อนหน้า',
-    mobNext: 'สถานีถัดไป',
-    ovHeading: 'ภาพรวมผลงาน ประสบการณ์ และเอกสารทั้งหมด',
-    ovBackToTrain: 'กลับสู่โหมดรถไฟ',
+    mobNext: 'ด่านถัดไป',
+    ovHeading: 'ภาพรวมภารกิจ ผลงาน ประสบการณ์ และเอกสารทั้งหมด',
+    ovBackToTrain: 'กลับสู่โหมดอัศวิน',
     btnOpenApp: 'เปิดใช้งานจริง ↗',
     btnGitHub: 'ดูโค้ด GitHub',
     btnGallery: 'ดูภาพหน้าจอ',
@@ -29,24 +29,26 @@ const UI_TEXT = {
     copied: 'คัดลอกเรียบร้อยแล้ว: ',
     btnWatchYT: 'ดูบน YouTube ↗',
     btnPlayTrailer: 'เล่นวิดีโอตัวอย่าง ▶',
-    honkMsg: 'ปู๊น ๆ! ยินดีต้อนรับสู่ขบวนผลงานของฟัยศรน์ครับ 🚂'
+    honkMsg: 'ฮี้! มุ่งหน้าสู่ปราสาทมังกรไปด้วยกันครับ! ⚔️',
+    dragonRoar: '🔥 ROAR! คลิกเพื่อปราบมังกร!',
+    dragonSlain: '✨ ปราบมังกรสำเร็จ! พร้อมเริ่มงานกับคุณแล้ว!'
   },
   en: {
-    brandSub: 'PORTFOLIO EXPRESS · LINE 06',
-    tabIntro: 'Intro',
-    tabLive: 'Live Apps',
+    brandSub: "KNIGHT'S JOURNEY · LVL 06",
+    tabIntro: 'Hero',
+    tabLive: 'Live Quests',
     tabProjects: 'Systems',
-    tabExp: 'Activities & Work',
-    tabContact: 'Contact',
-    btnPlay: 'Auto Ride',
+    tabExp: 'Guild & Work',
+    tabContact: 'Dragon Boss',
+    btnPlay: 'Auto Quest',
     btnPause: 'Pause',
     btnOverview: 'Overview',
     hintScroll: 'Scroll / Arrow Keys',
-    signScroll: 'Scroll or press arrow keys to start the ride',
+    signScroll: 'Scroll or press arrow keys to gallop onward',
     mobPrev: 'Prev',
-    mobNext: 'Next Stop',
-    ovHeading: 'All Stations — Portfolio & Documents Overview',
-    ovBackToTrain: 'Back to Train Mode',
+    mobNext: 'Next Quest',
+    ovHeading: 'All Quests — Portfolio & Documents Overview',
+    ovBackToTrain: 'Back to Knight Mode',
     btnOpenApp: 'Open Live App ↗',
     btnGitHub: 'GitHub Repo',
     btnGallery: 'View Screenshots',
@@ -56,35 +58,37 @@ const UI_TEXT = {
     copied: 'Copied to clipboard: ',
     btnWatchYT: 'Watch on YouTube ↗',
     btnPlayTrailer: 'Play Trailer ▶',
-    honkMsg: 'Choo-choo! Welcome aboard Faisorn Express! 🚂'
+    honkMsg: 'Charge! Onward to the Dragon’s Lair! ⚔️',
+    dragonRoar: '🔥 ROAR! Click to slay the Dragon!',
+    dragonSlain: '✨ Dragon Defeated! Ready to join your quest!'
   }
 };
 
 const ZONES = {
   dawn: {
-    th: 'ZONE 01 · DAWN — สถานีต้นทาง ยะลา–ปัตตานี',
-    en: 'ZONE 01 · DAWN — Origin Station Yala–Pattani',
-    warp: 'ZONE 01 // DAWN ORIGIN'
+    th: 'REALM 01 · DAWN — อาณาจักรเริ่มต้น ยะลา–ปัตตานี',
+    en: 'REALM 01 · DAWN — Starting Kingdom Yala–Pattani',
+    warp: 'REALM 01 // DAWN KINGDOM'
   },
   morning: {
-    th: 'ZONE 02 · MORNING — สถานีเว็บแอปออนไลน์ (Live Apps)',
-    en: 'ZONE 02 · MORNING — Live Production Apps',
-    warp: 'ZONE 02 // LIVE WEB APPS'
+    th: 'REALM 02 · MORNING — หุบเขาเว็บแอปออนไลน์ (Live Quests)',
+    en: 'REALM 02 · MORNING — Valley of Live Web Apps',
+    warp: 'REALM 02 // LIVE WEB QUESTS'
   },
   golden: {
-    th: 'ZONE 03 · GOLDEN HOUR — สถานีระบบองค์กร & เกม 3D',
-    en: 'ZONE 03 · GOLDEN HOUR — Enterprise Systems & 3D Game',
-    warp: 'ZONE 03 // ENTERPRISE & 3D'
+    th: 'REALM 03 · GOLDEN HOUR — ป้อมปราการระบบองค์กร & เกม 3D',
+    en: 'REALM 03 · GOLDEN HOUR — Enterprise Citadel & 3D Game',
+    warp: 'REALM 03 // CITADEL & 3D'
   },
   twilight: {
-    th: 'ZONE 04 · TWILIGHT — สถานีกิจกรรม งานสื่อ & ประสบการณ์',
-    en: 'ZONE 04 · TWILIGHT — IT Club, Media & Career',
-    warp: 'ZONE 04 // STUDIO & CAREER'
+    th: 'REALM 04 · TWILIGHT — ลานประลอง ชมรมไอที & ประสบการณ์',
+    en: 'REALM 04 · TWILIGHT — Guild Hall, Media & Career',
+    warp: 'REALM 04 // GUILD & CAREER'
   },
   night: {
-    th: 'ZONE 05 · STARRY NIGHT — สถานีปลายทาง ติดต่อ & เรซูเม่',
-    en: 'ZONE 05 · STARRY NIGHT — Final Terminal & Resumes',
-    warp: 'ZONE 05 // FINAL TERMINAL'
+    th: 'REALM 05 · DRAGON’S LAIR — รังมังกร · ภารกิจสุดท้าย & ติดต่อ',
+    en: 'REALM 05 · DRAGON’S LAIR — Final Boss & Contact',
+    warp: 'FINAL REALM // DRAGON’S LAIR'
   }
 };
 
@@ -178,7 +182,7 @@ const STOPS = [
     id: 'intro',
     zone: 'dawn',
     tabIndex: 0,
-    eyebrow: { th: 'STN 01 · ยินดีต้อนรับสู่ขบวนผลงาน', en: 'STN 01 · WELCOME ABOARD' },
+    eyebrow: { th: 'QUEST 01 · จุดเริ่มต้นการผจญภัย', en: 'QUEST 01 · THE ADVENTURE BEGINS' },
     headline: { th: 'สวัสดีครับ\nผม ฟัยศรน์ เฮะดือเระ', en: 'Hi, I’m\nFaisorn Hehduereh.' },
     summary: {
       th: 'นักพัฒนาเว็บและแอปพลิเคชันประสบการณ์กว่า 6 ปี (SCB, AIS, 7-Eleven) ควบคู่ทักษะตัดต่อวิดีโอ (Premiere Pro, After Effects, Canva), ซ่อมบำรุงไอที, วางระบบเครือข่าย และประสานงานกิจกรรมในฐานะอดีตประธานชมรมไอที ม.อ. ปัตตานี',
@@ -627,19 +631,19 @@ const STOPS = [
     ],
     overviewThumb: 'assets/images/sritrang-bo-1.jpg'
   },
-  // 14: Final Contact & 3 Resumes
+  // 14: Final Contact & Dragon Boss
   {
     id: 'contact',
     zone: 'night',
     tabIndex: 4,
-    eyebrow: { th: 'STN 14 · FINAL TERMINAL · ONLINE', en: 'STN 14 · FINAL TERMINAL · ONLINE' },
-    headline: { th: 'ถึงสถานีปลายทางแล้ว\nมาคุยกันนะครับ', en: 'Final Station.\nLet’s Connect.' },
+    eyebrow: { th: 'QUEST 14 · FINAL BOSS · DRAGON’S LAIR', en: 'QUEST 14 · FINAL BOSS · DRAGON’S LAIR' },
+    headline: { th: 'ถึงปราสาทมังกรแล้ว!\nมาเริ่มภารกิจร่วมกัน', en: 'Dragon’s Lair Reached!\nLet’s Connect.' },
     summary: {
-      th: 'ขอบคุณที่ร่วมเดินทางชมผลงานจนครบทุกสถานีครับ สามารถติดต่อสอบถาม นัดสัมภาษณ์ หรือเลือกดาวน์โหลดเรซูเม่ฉบับที่ตรงกับตำแหน่งงานของคุณได้ทันทีทั้ง 3 ฉบับ',
-      en: 'Thank you for riding through my portfolio! Reach out directly for interviews or download the resume edition tailored to your role.'
+      th: 'ขอบคุณที่ควบม้าผจญภัยชมผลงานจนถึงปราสาทมังกรครับ! ลองคลิกปุ่ม "ปราบมังกร" ด้านล่าง หรือเลือกติดต่อและดาวน์โหลดเรซูเม่ฉบับที่ตรงกับตำแหน่งงานของคุณได้ทันทีทั้ง 3 ฉบับ',
+      en: 'Thank you for riding all the way to the Dragon’s Lair! Click the Dragon to complete the quest, reach out directly, or download any of my 3 tailored resumes.'
     },
     type: 'contact',
-    ticketTag: 'SIGNAL TERMINAL · ONLINE',
+    ticketTag: 'VICTORY TERMINAL · ONLINE',
     overviewThumb: 'assets/images/salah-app-2.png'
   }
 ];
@@ -655,6 +659,7 @@ let autoPlayTimer = null;
 let soundEnabled = false;
 let wheelLocked = false;
 let warpTimer = null;
+let dragonSlain = false;
 let audioCtx = null;
 
 function t(obj) {
@@ -702,12 +707,12 @@ function playZoneChime() {
   playTone(783.99, 0.28, 'sine', 0.07, 0.18);
 }
 
-function playTrainHorn() {
+function playKnightFanfare() {
   if (!soundEnabled) return;
-  playTone(392.0, 0.22, 'sawtooth', 0.04, 0);
-  playTone(493.88, 0.22, 'sawtooth', 0.035, 0);
-  playTone(392.0, 0.34, 'sawtooth', 0.04, 0.26);
-  playTone(493.88, 0.34, 'sawtooth', 0.035, 0.26);
+  playTone(523.25, 0.12, 'triangle', 0.07, 0);
+  playTone(659.25, 0.12, 'triangle', 0.07, 0.09);
+  playTone(783.99, 0.14, 'triangle', 0.07, 0.18);
+  playTone(1046.5, 0.34, 'triangle', 0.08, 0.28);
 }
 
 /* ==========================================================
@@ -741,7 +746,10 @@ function applyUIText() {
   document.getElementById('playLabel').textContent = isAutoPlaying
     ? UI_TEXT[lang].btnPause
     : UI_TEXT[lang].btnPlay;
-  document.getElementById('trainSpeech').textContent = UI_TEXT[lang].honkMsg;
+  document.getElementById('knightSpeech').textContent = UI_TEXT[lang].honkMsg;
+  document.getElementById('dragonSpeech').textContent = dragonSlain
+    ? UI_TEXT[lang].dragonSlain
+    : UI_TEXT[lang].dragonRoar;
 }
 
 function renderProgressSegments() {
@@ -793,18 +801,18 @@ function renderStop(animate = false) {
 
   renderProgressSegments();
 
-  // Move Parallax & Train
+  // Move Parallax & Galloping Knight
   const ratio = currentStop / (STOPS.length - 1);
   document.getElementById('bandFar').style.transform = `translateX(${-Math.round(ratio * 900)}px)`;
   document.getElementById('bandMid').style.transform = `translateX(${-Math.round(ratio * 1350)}px)`;
   document.getElementById('railSleepers').style.backgroundPosition = `${-Math.round(ratio * 1800)}px 0`;
 
-  const trainEl = document.getElementById('expressTrain');
-  const trainLeft = 4 + ratio * 58; // smooth glide across track (4% -> 62%)
-  trainEl.style.left = `${trainLeft}%`;
+  const knightEl = document.getElementById('knightRider');
+  const knightLeft = 5 + ratio * 52; // smooth gallop up to facing the Dragon at right
+  knightEl.style.left = `${knightLeft}%`;
   if (animate) {
-    trainEl.classList.add('boosting');
-    setTimeout(() => trainEl.classList.remove('boosting'), 520);
+    knightEl.classList.add('charging');
+    setTimeout(() => knightEl.classList.remove('charging'), 450);
   }
 
   // Hide scroll sign after stop 0
@@ -835,7 +843,7 @@ function renderLeftQuickActions(stop) {
   const box = document.getElementById('stationQuickActions');
   if (stop.type === 'profile') {
     box.innerHTML = `
-      <button type="button" class="t-btn t-btn-primary" id="btnStartRide">${lang === 'th' ? 'ออกเดินทางชมผลงาน →' : 'Start the Ride →'}</button>
+      <button type="button" class="t-btn t-btn-primary" id="btnStartRide">⚔️ ${lang === 'th' ? 'ควบม้าออกผจญภัย →' : 'Begin the Quest →'}</button>
       <button type="button" class="t-btn" id="btnOpenResumeModal">📄 ${UI_TEXT[lang].btnResumePack}</button>
       <a href="https://github.com/faisol6" target="_blank" rel="noopener" class="t-btn">GitHub ↗</a>
     `;
@@ -863,9 +871,16 @@ function renderLeftQuickActions(stop) {
     `;
   } else if (stop.type === 'contact') {
     box.innerHTML = `
-      <button type="button" class="t-btn t-btn-primary" id="btnReplayJourney">↺ ${lang === 'th' ? 'เดินทางใหม่ตั้งแต่สถานี 01' : 'Replay from Station 01'}</button>
+      <button type="button" class="t-btn t-btn-primary" id="btnSlayDragon">${dragonSlain ? (lang === 'th' ? '🏆 ปราบมังกรสำเร็จแล้ว!' : '🏆 Dragon Defeated!') : (lang === 'th' ? '⚔️ โจมตีปราบมังกร!' : '⚔️ Slay the Dragon!')}</button>
+      <button type="button" class="t-btn" id="btnReplayJourney">↺ ${lang === 'th' ? 'เริ่มผจญภัยใหม่' : 'Replay Quest'}</button>
     `;
-    document.getElementById('btnReplayJourney').addEventListener('click', () => goToStop(0));
+    document.getElementById('btnSlayDragon').addEventListener('click', triggerDragonBattle);
+    document.getElementById('btnReplayJourney').addEventListener('click', () => {
+      dragonSlain = false;
+      document.getElementById('bossDragon').classList.remove('slain');
+      applyUIText();
+      goToStop(0);
+    });
   } else {
     box.innerHTML = '';
   }
@@ -877,8 +892,8 @@ function renderTicketCard(stop) {
   if (stop.type === 'profile') {
     card.innerHTML = `
       <div class="ticket-head">
-        <span class="ticket-head-left">🎫 BOARDING PASS · FAISORN HEHDUEREH</span>
-        <span class="ticket-status">ID: FH-06</span>
+        <span class="ticket-head-left">🛡️ HERO DOSSIER · FAISORN HEHDUEREH</span>
+        <span class="ticket-status">LVL 06</span>
       </div>
       <div class="ticket-body">
         <div class="profile-ticket-grid">
@@ -1114,6 +1129,10 @@ function renderTicketCard(stop) {
         <span class="ticket-status">READY</span>
       </div>
       <div class="ticket-body">
+        <div class="card-section-label">
+          <span>📞 ${lang === 'th' ? 'ช่องทางติดต่อ' : 'Contact Channels'}</span>
+          <small>DIRECT CONTACT</small>
+        </div>
         <div class="contact-rows">
           <div class="contact-line">
             <div><strong>PHONE</strong> <a href="tel:0624370537">062-437-0537</a></div>
@@ -1127,6 +1146,10 @@ function renderTicketCard(stop) {
             <div><strong>GITHUB</strong> <a href="https://github.com/faisol6" target="_blank" rel="noopener">github.com/faisol6 ↗</a></div>
             <span style="font-size:12px;color:#546e66;">LINE: faisol6</span>
           </div>
+        </div>
+        <div class="card-section-label">
+          <span>📄 ${lang === 'th' ? 'ดาวน์โหลดเรซูเม่ (Download Resume)' : 'Download Resume (PDF)'}</span>
+          <small>3 EDITIONS · PDF</small>
         </div>
         <div class="resume-pack-grid">
           ${RESUMES.map(
@@ -1439,15 +1462,35 @@ document.getElementById('langToggle').addEventListener('click', () => {
   if (overviewDrawer.classList.contains('open')) renderOverview();
 });
 
-// Clickable Express Train Easter Egg
-let honkTimer;
-document.getElementById('expressTrain').addEventListener('click', () => {
-  const train = document.getElementById('expressTrain');
-  train.classList.add('honking');
-  playTrainHorn();
-  clearTimeout(honkTimer);
-  honkTimer = setTimeout(() => train.classList.remove('honking'), 2400);
+// Clickable Knight & Boss Dragon Interactions
+let speechTimer;
+function triggerKnightCharge() {
+  const knight = document.getElementById('knightRider');
+  knight.classList.remove('charging');
+  void knight.offsetWidth;
+  knight.classList.add('charging', 'talking');
+  playKnightFanfare();
+  clearTimeout(speechTimer);
+  speechTimer = setTimeout(() => knight.classList.remove('talking'), 2500);
+}
+
+function triggerDragonBattle() {
+  triggerKnightCharge();
+  dragonSlain = !dragonSlain;
+  const dragon = document.getElementById('bossDragon');
+  dragon.classList.toggle('slain', dragonSlain);
+  applyUIText();
+  if (STOPS[currentStop].type === 'contact') {
+    renderLeftQuickActions(STOPS[currentStop]);
+  }
+}
+
+document.getElementById('knightRider').addEventListener('click', () => {
+  if (currentStop === STOPS.length - 1) triggerDragonBattle();
+  else triggerKnightCharge();
 });
+
+document.getElementById('bossDragon').addEventListener('click', triggerDragonBattle);
 
 // Mouse Wheel Scroll-to-Ride (ignores internal ticket scroll when ticket can scroll)
 window.addEventListener(
